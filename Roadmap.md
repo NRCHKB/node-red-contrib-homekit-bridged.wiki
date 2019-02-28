@@ -1,0 +1,2 @@
+Here is the roadmap (random order):
+* Add compatibility with Eve Energy ([as requested](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/issues/27))
