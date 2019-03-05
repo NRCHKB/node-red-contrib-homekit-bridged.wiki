@@ -128,7 +128,7 @@ Below is a collection of example flows that may be copied into your Node-RED dep
 
 This is an example of a switch item. The input nodes are "On" and "Off". The debug node will return values when the switch is turned on or off via the Home app on an Apple device.
 
-> How do I insert an image?
+![53748875-d3f54480-3e6b-11e9-916f-6bd1fd2b8d8f](https://user-images.githubusercontent.com/38265886/53822119-bcce5980-3f34-11e9-9202-9fb840af4899.png)
 
 Copyable Node-RED flow:
 ```
