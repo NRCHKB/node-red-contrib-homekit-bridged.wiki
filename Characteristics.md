@@ -1,5 +1,3 @@
-# Characteristics
-
 Characteristics are the values sent to the service item. They are generally true/false or number values. Here is a **non-comprehensive** list of services. Use this table to help determine which values and formats may be sent to each service node.
 
 | Characteristic | Format | Accepted Values | Notes |
