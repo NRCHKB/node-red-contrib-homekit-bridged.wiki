@@ -8,7 +8,13 @@ For new users, please start with the [official Node-RED docs](https://nodered.or
 ## Wiki Contents
 * [Roadmap](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Roadmap)
 * Examples
+   * Fan
    * [Light Bulb](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-Bulb)
+   * Occupancy detector
+   * Stateless Switch
+   * Smoke Detector
    * [Switch](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-Switch)
+   * Valve
+   * Window Covering
 * [Services](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Services)
 * [Characteristics](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Characteristics)
