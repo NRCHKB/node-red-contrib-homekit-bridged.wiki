@@ -1,5 +1,3 @@
-# Light Bulb
-
 ## Properties
 
 ### Available Properties
