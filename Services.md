@@ -1,6 +1,6 @@
-# All Services
+The Service node represents the single device you want to control or query. As of version 0.5.1, every service node creates its own HAP accessory.
 
-A (possibly incomplete) list of currently functional services (version 0.5.1)
+This is a (possibly incomplete) list of currently functional services (version 0.5.1)
 
 | Service Name | Required Characteristics | Example Items |
 | --- | --- | --- |
