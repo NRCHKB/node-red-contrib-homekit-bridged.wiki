@@ -1,5 +1,3 @@
-# Switch
-
 ## Properties
 
 | Characteristic | Optional/Required | Accepted Values |
