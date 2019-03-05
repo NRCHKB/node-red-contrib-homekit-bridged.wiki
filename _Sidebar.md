@@ -1,3 +1,4 @@
+[Home](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki)
 * [Roadmap](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Roadmap)
 * Examples
    * [Switch](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-Switch)
