@@ -9,3 +9,4 @@ Here is the roadmap (random order):
 * Review Speaker if it is working
 * Add interface binding ([as requested](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/issues/44))
 * Add support to manage other homebridged accesories (made outside of the node-red?)
+* Add more examples to Wiki page ([as described](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/issues/50))
