@@ -15,8 +15,8 @@ To have a Carbon Dioxide Sensor appear in the Home.app showing a peak level you 
 
 | Characteristic | Format | Accepted Values | Notes |
 | --- | :---: | :---: | --- |
-| CarbonDioxideLevel | float | value in units of ppm | `{"CarbonDioxideLevel":579}` |
-| CarbonDioxidePeekLevel | float | value in units of ppm for the peak level | `{"CarbonDioxidePeakLevel":1000}` |
+| CarbonDioxideLevel | float | 0 - 100,000 | Sets current carbon dioxide level in PPM |
+| CarbonDioxidePeekLevel | float | 0 - 100,000 | Example: sending `{"CarbonDioxidePeakLevel":1000}` sets the peak (or alarm) level to 1000 PPM |
 | CarbonDioxideDetected | uint8 | 0, 1 | Value of 0 indicates carbon dioxide levels are normal |
 | StatusActive | bool | true/false | `{"StatusActive":true}` / `{"StatusActive":false}` |
 
