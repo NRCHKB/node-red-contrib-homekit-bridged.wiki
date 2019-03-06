@@ -13,6 +13,7 @@ For new users, please start with the [official Node-RED docs](https://nodered.or
    * Occupancy detector
    * Stateless Switch
    * Smoke Detector
+   * [Carbon Monoxide Sensor](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-Carbon-Monoxide)
    * [Carbon Dioxide Sensor](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-Carbon-Dioxide-Sensor)
    * [Switch](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-Switch)
    * Valve
