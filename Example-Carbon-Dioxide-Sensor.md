@@ -5,9 +5,9 @@ To have a Carbon Dioxide Sensor appear in the Home.app showing a peak level you 
 
 | Characteristic | Optional/Required | Characteristic Properties (to enable property) |
 | --- | --- | --- |
-| CarbonDioxideLevel | Required | `{"CarbonDioxideDetected": 579}` |
+| CarbonDioxideDetected | Required | |
+| CarbonDioxideLevel | Optional | `{"CarbonDioxideDetected": 579}` |
 | CarbonDioxidePeakLevel | Optional | `{"CarbonDioxidePeakLevel": 1000}` |
-| CarbonDioxideDetected | Optional | `{"CarbonDioxideDetected": 1}` |
 | StatusActive | Optional | `{"StatusActive":true}` |
 
 
