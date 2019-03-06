@@ -1,7 +1,7 @@
 ## Properties
 
 ### Available Properties
-To have a Carbon Dioxide Sensor appear in the Home.app showing a peak level you can setup in the flow as detected, "Characteristic Properties" area of the service node.
+To have a Carbon Dioxide Sensor appear in the Home.app showing a peak level you can setup the flow as carbon dioxide is detected. The following characteristic properties are available:
 
 | Characteristic | Optional/Required | Characteristic Properties (to enable property) |
 | --- | --- | --- |
@@ -21,7 +21,7 @@ To have a Carbon Dioxide Sensor appear in the Home.app showing a peak level you 
 | StatusActive | bool | true/false | `{"StatusActive":true}` / `{"StatusActive":false}` |
 
 
-## Examples
+## Example
 
 These examples are meant to be copied into your Node-RED system and adapted to your setup.
 
