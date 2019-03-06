@@ -50,8 +50,8 @@ Characteristics are the values sent to the service item. They are generally true
 | Carbon monoxide level | float | 0 - 100 | Carbon monoxide level in parts per million |
 | Carbon monoxide peak level | float | 0 - 100 | Carbon monoxide peak level in parts per million |
 | Carbon dioxide detected | uint8 | 0, 1 | Normal=0, abnormal=1 |
-| Carbon monoxide level | float | 0 - 100,000 | Carbon dioxide level in parts per million |
-| Carbon monoxide peak level | float | 0 - 100,000 | Carbon dioxide peak level in parts per million |
+| Carbon dioxide level | float | 0 - 100,000 | Carbon dioxide level in parts per million |
+| Carbon dioxide peak level | float | 0 - 100,000 | Carbon dioxide peak level in parts per million |
 | Air quality | uint8 | 0 - 5 | Unknown=0, excellent=1, good=2, fair=3, inferior=4, poor=5 | 
 | Current air purifier state | uint8 | 0 - 2 | Inactive=0, idle=1, purifying=2 |
 | Current slat state | uint8 | 0 - 2 | Fixed=0, jammed=1, swinging=2 |
