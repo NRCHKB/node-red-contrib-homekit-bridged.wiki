@@ -5,9 +5,9 @@ To have a Carbon Dioxide Sensor appear in the Home.app showing a peak level you 
 
 | Characteristic | Optional/Required | Characteristic Properties (to enable property) |
 | --- | --- | --- |
-| CarbonDioxideLevel | Required | `{"CarbonDioxideLevel": 579}` |
+| CarbonDioxideLevel | Optional | `{"CarbonDioxideLevel": 579}` |
 | CarbonDioxidePeakLevel | Optional | `{"CarbonDioxidePeakLevel": 1000}` |
-| CarbonDioxideDetected | Optional |`{"CarbonDioxideDetected": 0}` |
+| CarbonDioxideDetected | Required |`{"CarbonDioxideDetected": 0}` |
 | StatusActive | Optional | `{"StatusActive":true}` |
 
 
@@ -27,7 +27,17 @@ These examples are meant to be copied into your Node-RED system and adapted to y
 
 **Please note:** Different from other HomeKit services (e. g. temperature sensor) the Home.app is not showing the carbon dioxide level on the device icon. To view the current value you have to open the preferences of the device in the Home.app. This works as designed by Apple and can't be changed with characteristics properties. 
 
-### CO2 Sensor
+### Simple CO2 Sensor
+
+This example is a simple CO2 sensor that is only ever "triggered" or "normal". The msg.payload going in is either `{"CarbonDioxideDetected":1}` or `{"CarbonDioxideDetected":0}` where 1 is "carbon dioxide detected" and 0 is "normal conditions".
+
+![screen shot 2019-03-06 at 9 51 04 am](https://user-images.githubusercontent.com/38265886/53894230-5cebb780-3ff5-11e9-81d8-fb1ec6fad816.png)
+
+```
+[{"id":"abf13091.ebbd38","type":"homekit-service","z":"54339415.36f384","bridge":"b070e578.4eca1","name":"Simple CO2","serviceName":"CarbonDioxideSensor","topic":"","manufacturer":"Default Manufacturer","model":"Default Model","serialNo":"Default Serial Number","characteristicProperties":"{}","x":870,"y":380,"wires":[["e1bd6875.39b18"]]},{"id":"e1bd6875.39b18","type":"debug","z":"54339415.36f384","name":"CO2 Debug","active":true,"tosidebar":true,"console":false,"tostatus":false,"complete":"payload","x":1050,"y":380,"wires":[]},{"id":"46f9e422.63a86c","type":"inject","z":"54339415.36f384","name":"Detected","topic":"","payload":"{\"CarbonDioxideDetected\":1}","payloadType":"json","repeat":"","crontab":"","once":false,"onceDelay":0.1,"x":680,"y":360,"wires":[["abf13091.ebbd38"]]},{"id":"ea1120d0.634c88","type":"inject","z":"54339415.36f384","name":"Not Detected","topic":"","payload":"{\"CarbonDioxideDetected\":0}","payloadType":"json","repeat":"","crontab":"","once":false,"onceDelay":0.1,"x":670,"y":400,"wires":[["abf13091.ebbd38"]]},{"id":"b070e578.4eca1","type":"homekit-bridge","z":"","bridgeName":"Node-Red-Homekit-Bridge","pinCode":"270-21-969","port":"34567","allowInsecureRequest":false,"manufacturer":"Default Manufacturer","model":"Default Model","serialNo":"Default Serial Number"}]
+```
+
+### Full Featured CO2 Sensor
 
 This is a example of a CO2 Sensor that triggers an event message in the Home.app in case the CO2 level is above a peak level. In this example the input nodes is a inject node just for a value of an assumed carbon dioxide level. In real life the author of that example gather the current value from a [Netatmo weather stations](https://www.netatmo.com/en-eu/weather?force_locale=en-eu) by accessing the [Netatmo Connect API](https://dev.netatmo.com/en-US/resources/technical/introduction). The debug node will return values set in the payload as it available in the Home.app on an Apple device.
 
