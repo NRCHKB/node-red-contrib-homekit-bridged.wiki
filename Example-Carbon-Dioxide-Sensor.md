@@ -39,7 +39,7 @@ This example is a simple CO2 sensor that is only ever "triggered" or "normal". T
 
 ### Full Featured CO2 Sensor
 
-This is a example of a CO2 Sensor that triggers an event message in the Home.app in case the CO2 level is above a peak level. In this example the input nodes is a inject node just for a value of an assumed carbon dioxide level. In real life the author of that example gather the current value from a [Netatmo weather stations](https://www.netatmo.com/en-eu/weather?force_locale=en-eu) by accessing the [Netatmo Connect API](https://dev.netatmo.com/en-US/resources/technical/introduction). The debug node will return values set in the payload as it available in the Home.app on an Apple device.
+This is a example of a CO2 Sensor that triggers an event message in the Home.app in case the CO2 level is above a threshold level of 1000. In this example the input nodes is a inject node just for a value of an assumed carbon dioxide level. In real life the author of that example gather the current value from a [Netatmo weather stations](https://www.netatmo.com/en-eu/weather?force_locale=en-eu) by accessing the [Netatmo Connect API](https://dev.netatmo.com/en-US/resources/technical/introduction). The debug node will return values set in the payload as it available in the Home.app on an Apple device.
 
 ![bildschirmfoto 2019-03-06 um 14 29 28](https://user-images.githubusercontent.com/37173958/53884669-6b00fe80-401c-11e9-8709-2cee51974111.png)
 
