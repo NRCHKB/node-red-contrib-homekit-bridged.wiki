@@ -6,6 +6,7 @@
    * Occupancy detector
    * Stateless Switch
    * Smoke Detector
+   * [Carbon Monoxide Sensor](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-Carbon-Monoxide-Sensor)
    * [Carbon Dioxide Sensor](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-Carbon-Dioxide-Sensor)
    * [Switch](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-Switch)
    * Valve
