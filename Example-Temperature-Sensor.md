@@ -16,7 +16,7 @@ To have a Temperature Sensor appear in the Home.app showing the temperature ever
 | --- | :---: | :---: | --- |
 | CurrentTemperature | float | -50.0 - 50.00 | The current temperature measured by an accessory. The value is a float in degrees Celsius or Fahrenheit |
 | StatusActive | bool | true/false | `{"StatusActive":true}` / `{"StatusActive":false}` |
-| TemperatureDisplayUnits | uint8 | 0, 1 | Charactieristics property is accepted by HomeKit for that Service type but has no effect. Values allowed 0=Celsius, 1=Fahrenheit `{TemperatureDisplayUnits" : 0}` |
+| TemperatureDisplayUnits | uint8 | 0, 1 | Charactieristics property is accepted by HomeKit for that service type but has no effect. Values allowed 0=Celsius, 1=Fahrenheit `{TemperatureDisplayUnits" : 0}` |
 
 
 ## Example
