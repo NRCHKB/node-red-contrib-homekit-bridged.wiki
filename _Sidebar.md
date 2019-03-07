@@ -3,7 +3,7 @@
 * Examples
    * [Air Purifier](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-AirPurifier)
    * [Carbon Monoxide Sensor](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-Carbon-Monoxide)
-   * [Carbon Dioxide Sensor](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-Carbon-Dioxide)
+   * [Carbon Dioxide Sensor](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-Carbon-Dioxide-Sensor)
    * Fan
    * [Light Bulb](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-Bulb)
    * Occupancy detector
