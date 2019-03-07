@@ -1,6 +1,6 @@
 ## Characteristics
 
-| Characteristic | Optional/Required | Accepted Values | Description |
+| Characteristic | Optional/<br>Required | Accepted<br>Values | Description |
 | --- | --- | --- | --- |
 | Active | Required | `{"On":true}` or `{"On":false}` | Whether the user wants the air purifier "on" or "off" |
 | CurrentAirPurifierState | Required | `{"On":true}` or `{"On":false}` | Whether the air purifier is actually "on" "off" or "idle" |
