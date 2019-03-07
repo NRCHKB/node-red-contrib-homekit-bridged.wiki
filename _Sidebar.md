@@ -1,6 +1,7 @@
 [Home](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki)
 * [Roadmap](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Roadmap)
 * Examples
+   * [Air Purifier](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-AirPurifier)
    * Fan
    * [Light Bulb](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-Bulb)
    * Occupancy detector
