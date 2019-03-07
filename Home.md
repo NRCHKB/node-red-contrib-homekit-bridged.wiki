@@ -18,7 +18,6 @@ For new users, please start with the [official Node-RED docs](https://nodered.or
    * Smoke Detector
    * [Switch](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-Switch)
    * [Temperature Sensor](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-Temperature-Sensor)
-Sensor)
    * Valve
    * Window Covering
 * [Services](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Services)
