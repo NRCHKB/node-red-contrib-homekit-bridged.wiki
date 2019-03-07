@@ -11,7 +11,6 @@
    * [Switch](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-Switch)
    * Smoke Detector
    * [Temperature Sensor](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-Temperature-Sensor)
-Sensor)
    * Valve
    * Window Covering
 * [Services](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Services)
