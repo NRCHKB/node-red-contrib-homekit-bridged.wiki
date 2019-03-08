@@ -1,4 +1,30 @@
-Characteristics are the values sent to the service item. They are generally true/false or number values. Here is a **non-comprehensive** list of services. Use this table to help determine which values and formats may be sent to each service node.
+Characteristics are the values sent to the service item. They are generally true/false or number values. All services have at least one required characteristic. For example the switch has only the required characteristic of `On`.
+
+## Characteristic Properties
+
+The HomeKit service node has a section called "Characteristic Properties". This section is used to define or initialize which characteristics you may send to your specific item. 
+
+![screen shot 2019-03-08 at 7 09 01 am](https://user-images.githubusercontent.com/38265886/54030392-102ceb80-4171-11e9-9da4-cbcbab5c7c68.png)
+
+An example of this is a simple light bulb, a dimmable light bulb, and a color changing light bulb. The "Characteristic Properties" field for each of these items would be:
+On/off bulb:
+```javascript
+{}
+```
+Dimmable bulb:
+```javascript
+{"Brightness":true}
+```
+Color changing bulb
+```javascript
+{"Brightness":true,"Hue":true,"Saturation":true}
+```
+
+The characteristic properties are used to tell the Home app the properties of the bulb, they do not send any values to Brightness, Hue, or Saturation. 
+
+## Available Characteristics
+
+Here is a **non-comprehensive** list of services. Use this table to help determine which values and formats may be sent to each service node.
 
 | Characteristic | Format | Accepted Values | Notes |
 | --- | :---: | :---: | --- |
