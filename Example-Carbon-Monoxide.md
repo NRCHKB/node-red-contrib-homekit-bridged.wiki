@@ -4,13 +4,13 @@
 To have a Carbon Monoxide Sensor appear in the Home.app showing a peak level you can setup the flow as carbon monoxide is detected. The following characteristic properties are available:
 To have a carbon monoxide sensor appear in the Home app, the CarbonMonoxide service is used. Required value is `CarbonMonoxideDetected`, there will be a simple example and detailed example included below. Characteristic Properties are not needed for this setup, the values will be updated in the Home app based on what is being sent from your sensors.
 
-| Characteristic | Optional/Required | Characteristic Properties (to enable property) |
+| Characteristic | Optional/Required | Characteristic Properties<br>(to enable property) |
 | --- | --- | --- |
 | CarbonMonoxideDetected | Required | |
-| CarbonMonoxideLevel | Optional | |
-| CarbonMonoxidePeakLevel | Optional | |
-| StatusActive | Optional | |
-
+| CarbonMonoxideLevel | Optional | `{"CarbonMonoxideLevel":true}` |
+| CarbonMonoxidePeakLevel | Optional | `{"CarbonMonoxideLevel":true}` |
+| CarbonDioxideLevel | Optional | `{"CarbonDioxideLevel":true}` |
+| CarbonDioxidePeakLevel | Optional | `{"CarbonDioxidePeakLevel":true}` |
 
 ### Details
 
