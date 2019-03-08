@@ -50,7 +50,7 @@ Here is a **non-exhaustive** list of services. Use this table to help determine 
 | CurrentDoorState | uint8 | 0 - 4 | Open=0, closed=1, opening=2, closing=3, stopped=4 |
 | CurrentHeatingCoolingState | uint8 | 0 - 4 | Off=0, heat=1, cool=2 |
 | CurrentRelativeHumidity | float | 0 - 100 | Percentage, step value = 1 |
-| CurrentTemperature | float | 0 - 100 | Celsius, step value = 0.1 |
+| CurrentTemperature | float | -100 - 100 | Celsius, step value = 0.1 |
 | HeatingThresholdTemperature | float | 0 - 25 | Celsius, step value = 0.1 |
 | Hue | float | 0 - 360 | Arcdegrees, step value = 1 |
 | LockCurrentState | uint8 | 0 - 3 | Unsecured=0, secured=1, jammed=2, unknown=3 |
