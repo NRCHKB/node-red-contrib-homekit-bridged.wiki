@@ -13,6 +13,7 @@ For new users, please start with the [official Node-RED docs](https://nodered.or
    * [Carbon Monoxide Sensor](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-Carbon-Monoxide)
    * Fan
    * [Light Bulb](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-Bulb)
+   * Motion Sensor
    * Occupancy detector
    * Stateless Switch
    * Smoke Detector
