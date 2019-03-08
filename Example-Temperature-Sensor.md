@@ -5,7 +5,7 @@ To have a Temperature Sensor appear in the Home.app showing the temperature ever
 
 | Characteristic | Optional/Required | Characteristic Properties (to enable property) |
 | --- | --- | --- |
-| CurrentTemperature | Required | `{"CurrentTemperature": 11.8}` |
+| CurrentTemperature | Required | Not needed for required characteristics. |
 | StatusActive | Optional | `{"StatusActive":true}` |
 | TemperatureDisplayUnits | Optional | `{"TemperatureDisplayUnits" : 1}` |
 
@@ -14,9 +14,9 @@ To have a Temperature Sensor appear in the Home.app showing the temperature ever
 
 | Characteristic | Format | Accepted Values | Notes |
 | --- | :---: | :---: | --- |
-| CurrentTemperature | float | -50.0 - 50.00 | The current temperature measured by an accessory. The value is a float in degrees Celsius or Fahrenheit |
+| CurrentTemperature | float | -100.0 - 100.00 | The current temperature measured by an accessory. The value is a float in degrees Celsius |
 | StatusActive | bool | true/false | `{"StatusActive":true}` / `{"StatusActive":false}` |
-| TemperatureDisplayUnits | uint8 | 0, 1 | Charactieristics property is accepted by HomeKit for that service type but has no effect. Values allowed 0=Celsius, 1=Fahrenheit `{"TemperatureDisplayUnits" : 0}` |
+| TemperatureDisplayUnits | uint8 | 0, 1 | Charactieristics property is accepted by HomeKit for that service type but has no effect. Values allowed 0=Celsius, 1=Fahrenheit `{"TemperatureDisplayUnits" : 0}`<br> Note the regional settings on your device dictate whether Celsius or Fahrenheit is displayed. |
 
 
 ## Example
