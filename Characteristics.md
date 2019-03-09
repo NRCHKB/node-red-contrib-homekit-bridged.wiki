@@ -31,7 +31,6 @@ This list is not meant to be a comprehensive or exhaustive list of general chara
 | Characteristic | Format | Accepted Values | Notes |
 | --- | :---: | :---: | --- |
 | StatusActive | bool | true/false | True indicates the accessory is active and has no errors |
-| StatusLowBattery | uint8 | 0, 1 | Normal battery=0, low battery=1 |
 | StatusTampered | uint8 | 0, 1 | Normal=0, tampered=1 |
 | StatusFault | uint8 | 0, 1 | Normal=0, fault=1 |
 
