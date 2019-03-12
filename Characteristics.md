@@ -28,6 +28,14 @@ Color changing bulb
     "Saturation":true
 }
 ```
+Color Temperature bulb
+```json
+{
+    "ColorTemperature": {
+         "minValue": 150,
+         "maxValue": 500
+    }
+}
 Dimmable bulb with 5% increments:
 ```json
 {
