@@ -2,25 +2,63 @@ Characteristics are the values sent to the service item. They are generally true
 
 ## Characteristic Properties
 
-The HomeKit service node has a section called "Characteristic Properties". This section is used to define or initialize which characteristics you may send to your specific item. 
+The HomeKit service node has a section called "Characteristic Properties". This section is used to define limits or initialize which characteristics you may send to your specific item. 
 
 ![screen shot 2019-03-08 at 7 09 01 am](https://user-images.githubusercontent.com/38265886/54030392-102ceb80-4171-11e9-9da4-cbcbab5c7c68.png)
 
-An example of this is a simple light bulb, a dimmable light bulb, and a color changing light bulb. The "Characteristic Properties" field for each of these items would be:
+The characteristic properties do not set any value in the item, instead they tell HomeKit that the item will be using that characteristic and define limits on the valid values.
+
+Here are some examples of how Characteristic Properties work. These will be moved to their respective example pages as more documentation is written ([help wanted](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/issues/50)).
+
 On/off bulb:
-```javascript
+```json
 {}
 ```
 Dimmable bulb:
-```javascript
-{"Brightness":true}
+```json
+{
+    "Brightness":true
+}
 ```
 Color changing bulb
-```javascript
-{"Brightness":true,"Hue":true,"Saturation":true}
+```json
+{
+    "Brightness":true,
+    "Hue":true,
+    "Saturation":true
+}
 ```
-
-The characteristic properties are used to tell the Home app the properties of the bulb, they do not send any values to Brightness, Hue, or Saturation. 
+Dimmable bulb with 5% increments:
+```json
+{
+    "Brightness":{
+        "minStep":5
+    }
+}
+```
+Security system with no "night" mode:
+```json
+{
+    "SecuritySystemCurrentState":
+        {
+            "validValues": [0,1,3,4]
+        },
+    "SecuritySystemTargetState":
+        {
+            "validValues": [0,1,3,4]
+        }
+}
+```
+Valve with only "irrigation" valve type (will show in Home app as sprinkler):
+```json
+{
+    "ValveType":
+    {
+        "minValue":1,
+        "maxValue":1
+    }
+}
+```
 
 ## General Characteristics
 
