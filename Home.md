@@ -5,6 +5,10 @@ This wiki will be used to share examples so that users may see how this plugin f
 
 For new users, please start with the [official Node-RED docs](https://nodered.org/docs/) before continuing.
 
+### [Quick Start Guide](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Quick-Start)
+
+***
+
 ## Wiki Contents
 * [Roadmap](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Roadmap)
 * Examples
