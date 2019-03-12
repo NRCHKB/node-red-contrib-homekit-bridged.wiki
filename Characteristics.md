@@ -10,17 +10,17 @@ The characteristic properties do not set any value in the item, instead they tel
 
 Here are some examples of how Characteristic Properties work. These will be moved to their respective example pages as more documentation is written ([help wanted](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/issues/50)).
 
-On/off bulb:
+### On/off bulb
 ```json
 {}
 ```
-Dimmable bulb:
+### Dimmable bulb
 ```json
 {
     "Brightness":true
 }
 ```
-Color changing bulb
+### Color changing bulb
 ```json
 {
     "Brightness":true,
@@ -40,7 +40,7 @@ You should watch out, that this values are in `Reciprocal megakelvin` so you hav
 }
 ```
 
-Dimmable bulb with 5% increments:
+### Dimmable bulb with 5% increments
 ```json
 {
     "Brightness":{
@@ -48,7 +48,7 @@ Dimmable bulb with 5% increments:
     }
 }
 ```
-Security system with no "night" mode:
+### Security system with no "night" mode
 ```json
 {
     "SecuritySystemCurrentState":
@@ -61,7 +61,7 @@ Security system with no "night" mode:
         }
 }
 ```
-Valve with only "irrigation" valve type (will show in Home app as sprinkler):
+### Valve with only "irrigation" valve type (will show in Home app as sprinkler)
 ```json
 {
     "ValveType":
