@@ -28,3 +28,4 @@ For new users, please start with the [official Node-RED docs](https://nodered.or
    * Window Covering
 * [Services](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Services)
 * [Characteristics](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Characteristics)
+* [Credits](https://github.com/node-red-contrib-homekit/node-red-contrib-homekit-bridged/wiki/Credits)
