@@ -5,9 +5,9 @@ To have a Carbon Dioxide Sensor appear in the Home.app showing a peak level you 
 
 | Characteristic | Optional/Required | Characteristic Properties (to enable property) |
 | --- | --- | --- |
+| CarbonDioxideDetected | Required |`{"CarbonDioxideDetected": 0}` |
 | CarbonDioxideLevel | Optional | `{"CarbonDioxideLevel": 579}` |
 | CarbonDioxidePeakLevel | Optional | `{"CarbonDioxidePeakLevel": 1000}` |
-| CarbonDioxideDetected | Required |`{"CarbonDioxideDetected": 0}` |
 | StatusActive | Optional | `{"StatusActive":true}` |
 
 
@@ -15,9 +15,9 @@ To have a Carbon Dioxide Sensor appear in the Home.app showing a peak level you 
 
 | Characteristic | Format | Accepted Values | Notes |
 | --- | :---: | :---: | --- |
+| CarbonDioxideDetected | uint8 | 0, 1 | Value of 0 indicates carbon dioxide levels are normal |
 | CarbonDioxideLevel | float | 0 - 100,000 | Sets current carbon dioxide level in PPM |
 | CarbonDioxidePeakLevel | float | 0 - 100,000 | This is the peak level detected. It could be used as a 24-hour maximum or an all time maximum depending on the Node-RED programming. |
-| CarbonDioxideDetected | uint8 | 0, 1 | Value of 0 indicates carbon dioxide levels are normal |
 | StatusActive | bool | true/false | `{"StatusActive":true}` / `{"StatusActive":false}` |
 
 
