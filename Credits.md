@@ -1,5 +1,13 @@
 This is a place where would like to thank those who have come before to build the work that we have added to. 
 
+### Where this came from
+
+The API work to interact between HomeKit and NodeJS is from [HAP-NodeJS](https://github.com/KhaosT/HAP-NodeJS).
+
+[Marius Schmeding](https://github.com/mschm/node-red-contrib-homekit) made the first version of the Node-RED plugin to use HAP-NodeJS. His work was later forked by [Oliver Rahner](https://github.com/oliverrahner) who put in a good effort to move over to bridged connections to HomeKit.
+
+Many others have come and gone adding to the work. Thanks to each of you!
+
 ### Oliver Rahner explains his work
 
 > As Marius Schmeding seems to have abandoned his great [work](https://github.com/mschm/node-red-contrib-homekit), I decided to fork his repo and to introduce some major rework.
