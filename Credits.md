@@ -1,6 +1,6 @@
 This is a place where would like to thank those who have come before to build the work that we have added to. 
 
-### Where this came from
+### Where the Project came from
 
 The API work to interact between HomeKit and NodeJS is from [HAP-NodeJS](https://github.com/KhaosT/HAP-NodeJS).
 
