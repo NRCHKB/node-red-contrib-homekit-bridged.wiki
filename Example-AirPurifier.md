@@ -50,7 +50,7 @@ Copyable Node-RED flow:
 
 ### Full Featured Air Purifier
 
-**As of March 8, 2019 this requires running the Dev branch**
+**Requires version 0.6 or better**
 
 This air purifier example shows a full-featured air purifier. It has a parent service (purifier) and a child service (filter state). The basic operation is the same as described above, additions are child lock, oscillate, fan speed, and filter status.
 
