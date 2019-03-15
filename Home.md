@@ -5,27 +5,27 @@ This wiki will be used to share examples so that users may see how this plugin f
 
 For new users, please start with the [official Node-RED docs](https://nodered.org/docs/) before continuing.
 
-### [Quick Start Guide](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Quick-Start)
+### [Quick Start Guide](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Quick-Start)
 
 ***
 
 ## Wiki Contents
-* [Roadmap](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Roadmap)
+* [Roadmap](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Roadmap)
 * Examples
-   * [Air Purifier](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-AirPurifier)
-   * [Carbon Dioxide Sensor](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-Carbon-Dioxide-Sensor)
-   * [Carbon Monoxide Sensor](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-Carbon-Monoxide)
+   * [Air Purifier](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-AirPurifier)
+   * [Carbon Dioxide Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Carbon-Dioxide-Sensor)
+   * [Carbon Monoxide Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Carbon-Monoxide)
    * Fan
-   * [Light Bulb](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-Bulb)
+   * [Light Bulb](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Bulb)
    * Motion Sensor
    * Occupancy detector
    * Stateless Switch
    * Smoke Detector
-   * [Switch](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-Switch)
-   * [Temperature Sensor](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Example-Temperature-Sensor)
+   * [Switch](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Switch)
+   * [Temperature Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Temperature-Sensor)
    * Thermostat
    * Valve
    * Window Covering
-* [Services](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Services)
-* [Characteristics](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/wiki/Characteristics)
-* [Credits](https://github.com/node-red-contrib-homekit/node-red-contrib-homekit-bridged/wiki/Credits)
+* [Services](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Services)
+* [Characteristics](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Characteristics)
+* [Credits](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Credits)
