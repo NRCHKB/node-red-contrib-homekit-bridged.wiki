@@ -17,4 +17,4 @@
    * Window Covering
 * [Services](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Services)
 * [Characteristics](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Characteristics)
-* [Credits](https://github.com/node-red-contrib-homekit/node-red-contrib-homekit-bridged/wiki/Credits)
+* [Credits](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Credits)
