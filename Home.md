@@ -23,7 +23,7 @@ For new users, please start with the [official Node-RED docs](https://nodered.or
    * Smoke Detector
    * [Switch](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Switch)
    * [Temperature Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Temperature-Sensor)
-   * Thermostat
+   * [Thermostat](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Thermostat)
    * Valve
    * [Window Covering](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Window-Covering)
 * [Services](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Services)
