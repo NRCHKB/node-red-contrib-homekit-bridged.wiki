@@ -10,11 +10,11 @@ Additionally, Horizontal and Vertical tilt angles can be added, as well as infor
 | TargetPosition | Required |  |
 | CurrentPosition | Required|
 | PositionState| Optional | |
-| TargetHorizontalTiltAngle | Optional | { "TargetHorizontalTiltAngle": true } |
-| CurrentHorizontalTiltAngle | Optional | { "CurrentHorizontalTiltAngle": true } |
-| TargetVerticalTiltAngle | Optional | { "TargetVerticalTiltAngle": true } |
-| CurrentVerticalTiltAngle | Optional | { "CurrentVerticalTiltAngle": true } |
-| ObstructionDetected | Optional | { "ObstructionDetected": true } |
+| TargetHorizontalTiltAngle | Optional | `{ "TargetHorizontalTiltAngle": true }` |
+| CurrentHorizontalTiltAngle | Optional | `{ "CurrentHorizontalTiltAngle": true }` |
+| TargetVerticalTiltAngle | Optional | `{ "TargetVerticalTiltAngle": true }` |
+| CurrentVerticalTiltAngle | Optional | `{ "CurrentVerticalTiltAngle": true }` |
+| ObstructionDetected | Optional | `{ "ObstructionDetected": true }` |
 
 ### Details
 
