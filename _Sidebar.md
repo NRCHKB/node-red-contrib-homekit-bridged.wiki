@@ -4,7 +4,7 @@
    * [Air Purifier](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-AirPurifier)
    * [Carbon Dioxide Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Carbon-Dioxide-Sensor)
    * [Carbon Monoxide Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Carbon-Monoxide)
-   * Fan
+   * [Fan V2](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Fan-V2)
    * [Light Bulb](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Bulb)
    * Motion Sensor
    * Occupancy detector
