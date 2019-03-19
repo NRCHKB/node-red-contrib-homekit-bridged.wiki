@@ -8,6 +8,7 @@
    * [Light Bulb](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Bulb)
    * Motion Sensor
    * Occupancy detector
+   * [Security System](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Security-System)
    * Stateless Switch
    * Smoke Detector
    * [Switch](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Switch)
