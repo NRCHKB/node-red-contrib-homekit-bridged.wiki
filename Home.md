@@ -13,6 +13,7 @@ For new users, please start with the [official Node-RED docs](https://nodered.or
 * [Roadmap](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Roadmap)
 * Examples
    * [Air Purifier](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-AirPurifier)
+   * Alarm System
    * [Carbon Dioxide Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Carbon-Dioxide-Sensor)
    * [Carbon Monoxide Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Carbon-Monoxide)
    * [Fan V2](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Fan-V2)
