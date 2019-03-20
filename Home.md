@@ -18,7 +18,7 @@ For new users, please start with the [official Node-RED docs](https://nodered.or
    * [Fan V2](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Fan-V2)
    * [Light Bulb](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Bulb)
    * Motion Sensor
-   * Occupancy detector
+   * [Occupancy detector](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Occupancy-Sensor)
    * [Security System](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Security-System)
    * Stateless Switch
    * Smoke Detector
