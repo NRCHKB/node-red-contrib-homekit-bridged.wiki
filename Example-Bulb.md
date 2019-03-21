@@ -59,7 +59,7 @@ This is an example of a color light bulb item. The input nodes include off, red,
 
 Depending on your hardware, it is likely that you will be using HSV, RGB, or HSL color format. HomeKit uses the HSV color space. Provided in this flow are functions that create off, red, green, blue, and white arrays for each of these color spaces. These arrays are then converted to HSV and sent to the HomeKit node. (note HSV is also called HSB, these are equivalent)
 
-Simply replace the correct `Input` node with your input and the correct `Output` debug node with your output. Note there is loop prevention built into the `Out Format` function so the outgoing messages are only sent when originating within the Home app on your device.
+Simply replace the correct `Input` node with your input and the correct `Output` debug node with your output. Note there is loop prevention built into the `Output` function so the outgoing messages are only sent when originating within the Home app on your device.
 
 <img width="1473" alt="Screen Shot 2019-03-20 at 8 31 45 PM" src="https://user-images.githubusercontent.com/38265886/54729050-3c704100-4b4f-11e9-994e-261bba93f7ab.png">
 
