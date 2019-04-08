@@ -5,6 +5,7 @@
    * [Carbon Dioxide Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Carbon-Dioxide-Sensor)
    * [Carbon Monoxide Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Carbon-Monoxide)
    * [Fan V2](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Fan-V2)
+   * [Garage door](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Garage-Door)
    * [Light Bulb](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Bulb)
    * Motion Sensor
    * [Occupancy detector](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Occupancy-Sensor)
