@@ -8,6 +8,7 @@ Garage door is dangerous cause it can lock you inside or damage your car. Thats 
 * Door fully opened
 * Door fully closed
 * Obstruction sensor
+
 Motion sensor or button inside to open it manually also is optional.
 
 ## Examples
