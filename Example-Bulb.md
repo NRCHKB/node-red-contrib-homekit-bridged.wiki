@@ -11,6 +11,8 @@ To have a bulb appear in the Home app as dimmable, colored, or adjustable temper
 | Saturation | Optional | `{"Saturation":true}` |
 | Color temperature | Optional | `{"ColorTemperature":true}` |
 
+**IMPORTANT**: characteristic properties DO NOT set any value in the Home app, only define which values the Home app should display. For example defining any `Brightness` value will only define the bulb as "dimmable" - it will never set an actual brightness in HomeKit.
+
 ### Details
 
 | Characteristic | Format | Accepted Values | Notes |
