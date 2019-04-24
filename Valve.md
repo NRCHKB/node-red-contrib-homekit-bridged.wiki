@@ -25,9 +25,9 @@ Valve item has 2 required properties: `Active` and `InUse`. `Active` determines 
 | --- | :---: | :---: | --- |
 | Active | int | 0, 1 | `{"Active":0}` / `{"Active":1}` |
 | InUse | int | 0, 1 | `{"InUse":0}` / `{"InUse":1}` |
-| SetDuration | int | 0 - (unknown) | Seconds, step value = 1 |
-| RemainingDuration | int | 0 - (unknown) | Seconds, step value = 1 |
-| ValveType | int | 0 - (unknown) | Known values: 0=generic valve, 1=sprinkler; step value=1 |
+| SetDuration | uint32 | 0 - 3600 | Seconds, step value = 1 |
+| RemainingDuration | uint32 | 0 - 3600 | Seconds, step value = 1 |
+| ValveType | int | 0 - 3 | Known values: 0=generic valve, 1=sprinkler; step value=1 |
 
 ### Possible Combinations
 The combination of `Active` and `InUse` characteristics will determine what the Home app shows for the valve item. Here is a table showing all combinations:
