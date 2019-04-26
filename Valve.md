@@ -74,6 +74,9 @@ These properties define the sprinkler to show as a "sprinkler" in HomeKit (rathe
 }
 ```
 
+### Important notes:
+
+The topic must be set in HomeKit to filter nodes based on incoming topic.
 
 Copyable Node-RED flow:
 ```
