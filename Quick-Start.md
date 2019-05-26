@@ -16,7 +16,7 @@
 
 Congratulations! You should now be able to press the "on" and "off" inject nodes in Node-RED to see the switch change in the Home app. You can also change the switch in your Home app and watch the debug screen in Node-RED to see `{"On":true}` and `{"On":false}` messages come in.
 
-**### Important!**
+### Important!
 After you deploy changes in Node-RED with a "Full" Deploy or deploy changes within one of your HomeKit nodes, always restart your Node-RED instance before testing. Unfortunately there is a bug in the current version, which causes this. Sorry for the inconvenience we are working on a fix for this.
 So if something is not working after you apply some changes (eg.: accessory not appearing in Home.app or not working as it should) you should always try first to restart Node-RED. You can do this easily if your system uses systemctl:
 
