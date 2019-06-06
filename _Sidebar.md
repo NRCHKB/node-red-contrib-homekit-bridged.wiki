@@ -16,6 +16,7 @@
    * [Temperature Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Temperature-Sensor)
    * [Thermostat](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Thermostat)
    * [Valve](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Valve)
+   * [Window](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Window)
    * [Window Covering](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Window-Covering)
 * [Services](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Services)
 * [Characteristics](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Characteristics)
