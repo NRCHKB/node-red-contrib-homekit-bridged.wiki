@@ -45,7 +45,7 @@ For new users, please start with the [official Node-RED docs](https://nodered.or
    * [Thermostat](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Thermostat)
    * Time Information
    * [Valve](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Valve)
-   * Window
+   * [Window](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Window)
    * [Window Covering](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Window-Covering)
 * [Services](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Services)
 * [Characteristics](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Characteristics)
