@@ -23,7 +23,7 @@ For new users, please start with the [official Node-RED docs](https://nodered.or
    * Door
    * Doorbell
    * [Fan V2](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Fan-V2)
-   * Garage Door Opener
+   * [Garage door](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Garage-Door)
    * Humidity Sensor
    * Leak Sensor
    * Light Sensor
@@ -37,7 +37,7 @@ For new users, please start with the [official Node-RED docs](https://nodered.or
    * Relay
    * [Security System](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Security-System)
    * Speaker
-   * Stateless Switch
+   * [Stateless Programmable Switch](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Stateless-Programmable-Switch)
    * Stateful Programmable Switch
    * Smoke Detector
    * [Switch](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Switch)
