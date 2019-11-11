@@ -1,4 +1,8 @@
-This is a flow I created to integrate my Sonoff-Tasmota flashed WiFi Dimmers with HomeKit.  The dimmers are these Tuya based dimmers that I flashed with [Tuya-convert](https://github.com/ct-Open-Source/tuya-convert) to load onto them sonoff-tasmota.
+This is a flow I created to integrate my Sonoff-Tasmota flashed [WiFi Dimmers](https://github.com/arendst/Tasmota/issues/4003) with HomeKit.
+
+![](https://user-images.githubusercontent.com/19808920/68629958-b1640280-04b3-11ea-8f25-17f107abceb5.png)
+
+
 
 
 ```
