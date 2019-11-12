@@ -1,4 +1,4 @@
-Welcome to the node-red-contrib-homekit-bridged wiki!
+Welcome to the NRCHKB wiki!
 
 ## Getting Started
 This wiki will be used to share examples so that users may see how this plugin functions and get started more easily with copyable flows for each HomeKit service. This page will assume you are familiar with Node-RED basics. 
