@@ -1,6 +1,6 @@
 This is a flow I created to integrate my Sonoff-Tasmota flashed [WiFi Dimmers](https://github.com/arendst/Tasmota/issues/4003) with HomeKit. This flow creates a dimmable light in HomeKit, and also detects if the device is disconnected, and sets the device as 'not responding' after 15 minutes.
 
-![](https://user-images.githubusercontent.com/19808920/68629958-b1640280-04b3-11ea-8f25-17f107abceb5.png)
+![](https://user-images.githubusercontent.com/19808920/68632765-8da5ba00-04bd-11ea-8d52-f7e41d21d71d.png)
 
 To set this up for use in your environment you will need to change a couple of settings
 
