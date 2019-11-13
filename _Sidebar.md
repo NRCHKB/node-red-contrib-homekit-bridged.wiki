@@ -36,8 +36,6 @@
    * [Valve](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Valve)
    * [Window](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Window)
    * [Window Covering](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Window-Covering)
-* Sample Flows
-   * [Sonoff-Tasmota Dimmer](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Sample-Sonoff-Dimmer)
 * [Services](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Services)
 * [Characteristics](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Characteristics)
 * [Credits](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Credits)
