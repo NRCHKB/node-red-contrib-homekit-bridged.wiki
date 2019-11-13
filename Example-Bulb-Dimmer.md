@@ -131,7 +131,6 @@ To set this up for use in your environment you will need to change a couple of s
 
 5 - Set the topic of the HomeKit to include your device name. ie 'cmnd/sonoff-1790/'
 
-#### Example
 
 Copyable Node-RED code:
 
