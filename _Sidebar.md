@@ -16,7 +16,7 @@
    * Humidity Sensor
    * Leak Sensor
    * Light Sensor
-   * [Light Bulb](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Bulb)
+   * [Light Bulb / Dimmer](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Bulb-Dimmer)
    * Lock Management
    * Lock Mechanism
    * Microphone
