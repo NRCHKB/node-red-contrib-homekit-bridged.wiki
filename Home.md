@@ -13,7 +13,7 @@ For new users, please start with the [official Node-RED docs](https://nodered.or
 * [Roadmap](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Roadmap)
 * Examples
    * [Air Purifier](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-AirPurifier)
-   * Air Quality Sensor
+   * [Air Quality Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Air-Quality-Sensor)
    * Battery Service
    * Camera Control
    * Camera RTP Stream Management
