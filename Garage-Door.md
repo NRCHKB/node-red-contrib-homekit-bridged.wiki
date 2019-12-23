@@ -6,11 +6,11 @@ GarageDoorOpener
 
 | Characteristic | Optional/<br>Required | Accepted<br>Values | Description |
 | --- | --- | --- | --- |
-|ObstructionDetected|Required|`true,false`|Status of obstructions|
-|TargetDoorState|Required|0, 1|**0**: open, **1**: closed|
-|CurrentDoorState|Required|0, 1, 2, 3, 4|**0**: open, **1**: closed, **2**: opening, **3**: closing, **4**: stopped|
-|LockTargetState|Optional|0, 1|**0**: unsecured, **1**: secured|
-|LockCurrentState|Optional|0, 1, 2, 3|**0**: unsecured, **1**: secured, **2**: jammed, **3**: unknown|
+|ObstructionDetected|Required|`true`, `false`|Status of obstructions. Default: `false`|
+|TargetDoorState|Required|0, 1|`0`: open, `1`: closed. Default: `0`|
+|CurrentDoorState|Required|0, 1, 2, 3, 4|`0`: open, `1`: closed, `2`: opening, `3`: closing, `4`: stopped. Default: `0`|
+|LockTargetState|Optional|0, 1|`0`: unsecured, `1`: secured. Default: `0`|
+|LockCurrentState|Optional|0, 1, 2, 3|`0`: unsecured, `1`: secured, `2`: jammed, `3`: unknown. Default: `0`|
 |Name|Optional|`String`||
 
 ## Synopsis
