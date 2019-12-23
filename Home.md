@@ -14,32 +14,32 @@ For new users, please start with the [official Node-RED docs](https://nodered.or
 * Examples
    * [Air Purifier](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-AirPurifier)
    * [Air Quality Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Air-Quality-Sensor)
-   * Battery Service
+   * [Battery Service](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/BatteryService)
    * Camera Control
-   * Camera RTP Stream Management
+   * [Camera RTP Stream Management](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/CameraRTPStreamManagement)
    * [Carbon Dioxide Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Carbon-Dioxide-Sensor)
    * [Carbon Monoxide Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Carbon-Monoxide)
-   * Contact Sensor
-   * Door
-   * Doorbell
+   * [Contact Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/ContactSensor)
+   * [Door](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Door)
+   * [Doorbell](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Doorbell)
    * [Fan V2](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Fan-V2)
    * [Garage door](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Garage-Door)
-   * Humidity Sensor
-   * Leak Sensor
-   * Light Sensor
+   * [Humidity Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/HumiditySensor)
+   * [Leak Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/LeakSensor)
+   * [Light Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/LightSensor)
    * [Light Bulb / Dimmer](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Bulb-Dimmer)
    * Lock Management
-   * Lock Mechanism
-   * Microphone
-   * Motion Sensor
+   * [Lock Mechanism](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/LockMechanism)
+   * [Microphone](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Microphone)
+   * [Motion Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/MotionSensor)
    * [Occupancy detector](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Occupancy-Sensor)
-   * Outlet
+   * [Outlet](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Outlet)
    * Relay
    * [Security System](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Security-System)
-   * Speaker
+   * [Speaker](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Speaker)
    * [Stateless Programmable Switch](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Stateless-Programmable-Switch)
    * Stateful Programmable Switch
-   * Smoke Detector
+   * [Smoke Detector](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/SmokeSensor)
    * [Switch](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Switch)
    * [Temperature Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Temperature-Sensor)
    * [Thermostat](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Thermostat)
