@@ -1,7 +1,17 @@
-## Properties
+## Service
 
-### Available Properties
-Looks like garage door have no available Properties at all.
+GarageDoorOpener
+
+## Characteristics
+
+| Characteristic | Optional/<br>Required | Accepted<br>Values | Description |
+| --- | --- | --- | --- |
+|ObstructionDetected|Required|`true,false`|Status of obstructions|
+|TargetDoorState|Required|0, 1|**0**: open, **1**: closed|
+|CurrentDoorState|Required|0, 1, 2, 3, 4|**0**: open, **1**: closed, **2**: opening, **3**: closing, **4**: stopped|
+|LockTargetState|Optional|0, 1|**0**: unsecured, **1**: secured|
+|LockCurrentState|Optional|0, 1, 2, 3|**0**: unsecured, **1**: secured, **2**: jammed, **3**: unknown|
+|Name|Optional|`String`||
 
 ## Synopsis
 Garage door is dangerous cause it can lock you inside or damage your car. Thats why it is a good idea to have at least 3 sensors:
