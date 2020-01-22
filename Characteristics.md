@@ -8,7 +8,7 @@ The HomeKit service node has a section called "Characteristic Properties". This 
 
 The characteristic properties do not set any value in the item, instead they tell HomeKit that the item will be using that characteristic and define limits on the valid values.
 
-Here are some examples of how Characteristic Properties work. These will be moved to their respective example pages as more documentation is written ([help wanted](https://github.com/oliverrahner/node-red-contrib-homekit-bridged/issues/50)).
+Here are some examples of how Characteristic Properties work. These will be moved to their respective example pages as more documentation is written ([help wanted](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/issues/50)).
 
 ### On/off bulb
 ```json
