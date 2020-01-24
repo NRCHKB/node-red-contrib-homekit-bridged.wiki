@@ -1,4 +1,3 @@
-# Switch Service
 Switch allow for implementing on/off logic to your devices.
 
 ## Properties
