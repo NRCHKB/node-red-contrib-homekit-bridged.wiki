@@ -34,7 +34,7 @@
    * [Thermostat](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Thermostat)
    * Time Information
    * [Valve](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Valve)
-   * [Washing Machine Monitor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Washing-Machine-in-Use)
+   * [Washing Machine Monitor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Washing-Machine-Monitor)
    * [Window](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Window)
    * [Window Covering](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Window-Covering)
 * [Services](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Services)
