@@ -17,7 +17,7 @@ rule2 on Time#Minute|10 do power 1 endon
 WifiConfig 5
 ```
 
-So - rule1 : upon disconnect, switch router off, wait 15 seconds (think it's enough for 'cold boot'), power router on, and wait 180 seconds for router to boot (if no waiting - sonoff will reboot router in loop, because router cannot start WIFI immediately upon powering on).
+rule1 : upon disconnect, switch router off, wait 15 seconds (think it's enough for 'cold boot'), power router on, and wait 180 seconds for router to boot (if no waiting - sonoff will reboot router in loop, because router cannot start WIFI immediately upon powering on).
 
 rule 2: just power router ON each 10 minutes. That's in case someone (or you) incidentally switch off router remotely - you cannot issue the command for powering it on back. So even if you powered off your router, it will be back ON for less than 10 minutes.. YOU CAN OBEY THIS RULE - router will be powered ON back due to rule1 in case you power it off.
 
@@ -38,5 +38,9 @@ Once you import this flow you need to change these nodes for you environment.
 3 - EMAIL -> Internet Down - Update the email address to your email address.
 
 4 - FUNCTION -> If down - Edit function to use your outlets topic.
+
+5 - INJECT -> Status - Update topic to your outlet
+
+
 
 
