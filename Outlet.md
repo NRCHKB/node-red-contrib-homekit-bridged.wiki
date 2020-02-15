@@ -37,4 +37,6 @@ Once you import this flow you need to change these nodes for you environment.
 
 3 - EMAIL -> Internet Down - Update the email address to your email address.
 
+4 - FUNCTION -> If down - Edit function to use your outlets topic.
+
 
