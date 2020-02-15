@@ -5,7 +5,7 @@
 |On|Required|`true`, `false`|Active status. Default: `false`|
 |OutletInUse|Required|`true`, `false`|In use status. Default: `false`|
 
-## Using an outlet as an Internet Down detector and reset your modem
+## Using an outlet as an Internet Down detector and reset your modem automatically when internet access is lost.
 
 For this use case, I have an outlet module ( in my case a WION Outlet ) that has my router plugged in to it and flashed with TASMOTA.
 
