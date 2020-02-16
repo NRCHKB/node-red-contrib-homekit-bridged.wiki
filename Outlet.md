@@ -15,6 +15,8 @@ In TASMOTA I have this config
 rule1 on wifi#disconnected do backlog power 0;delay 150;power 1; delay 1800 endon
 rule2 on Time#Minute|10 do power 1 endon
 WifiConfig 5
+rule1 1
+rule2 1
 ```
 
 rule1 : upon disconnect, switch router off, wait 15 seconds (think it's enough for 'cold boot'), power router on, and wait 180 seconds for router to boot (if no waiting - sonoff will reboot router in loop, because router cannot start WIFI immediately upon powering on).
