@@ -12,9 +12,11 @@ For this use case, I have an outlet module ( in my case a WION Outlet ) that has
 In TASMOTA I have this config
 
 ```
+PowerOnState 1
+SetOption55 1
+WifiConfig 4
 rule1 on wifi#disconnected do backlog power 0;delay 150;power 1; delay 1800 endon
 rule2 on Time#Minute|10 do power 1 endon
-WifiConfig 5
 rule1 1
 rule2 1
 ```
