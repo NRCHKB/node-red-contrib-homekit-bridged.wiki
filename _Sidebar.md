@@ -30,6 +30,7 @@
    * Stateful Programmable Switch
    * [Smoke Detector](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/SmokeSensor)
    * [Switch](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Switch)
+   * [Television Service](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Television-Service)
    * [Temperature Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Temperature-Sensor)
    * [Thermostat](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Thermostat)
    * Time Information
