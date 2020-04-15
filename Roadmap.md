@@ -3,6 +3,7 @@ Here is a list of some things that have been accomplished over the last year or 
 (updated April 15, 2020)
 
 ## Potential next developments:
+* Characteristics properties as GUI option in node configuration
 * Add compatibility for custom characteristics ([as requested](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/issues/52))
 * Add compatibility with Eve Energy ([as requested](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/issues/27))
 * Explore possibility of 2-way audio for cameras ([discussion here](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/issues/232))
