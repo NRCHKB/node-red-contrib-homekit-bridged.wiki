@@ -6,8 +6,11 @@ To have a Temperature Sensor appear in the Home.app showing the temperature ever
 | Characteristic | Optional/Required | Characteristic Properties (to enable property) |
 | --- | --- | --- |
 | CurrentTemperature | Required | Not needed for required characteristics. |
+| Name| Optional | `{"Name":"Temperature"}` |
 | StatusActive | Optional | `{"StatusActive":true}` |
-| TemperatureDisplayUnits | Optional | `{"TemperatureDisplayUnits" : 1}` |
+| StatusFault | Optional | `{"StatusFault":false}` |
+| StatusLowBattery | Optional | `{"StatusLowBattery":false}` |
+| StatusTampered | Optional | `{"StatusTampered ":false}` |
 
 
 ### Details
@@ -15,9 +18,11 @@ To have a Temperature Sensor appear in the Home.app showing the temperature ever
 | Characteristic | Format | Accepted Values | Notes |
 | --- | :---: | :---: | --- |
 | CurrentTemperature | float | -100.0 - 100.00 | The current temperature measured by an accessory. The value is a float in degrees Celsius |
-| StatusActive | bool | true/false | `{"StatusActive":true}` / `{"StatusActive":false}` |
-| TemperatureDisplayUnits | uint8 | 0, 1 | Charactieristics property is accepted by HomeKit for that service type but has no effect. Values allowed 0=Celsius, 1=Fahrenheit `{"TemperatureDisplayUnits" : 0}`<br> Note the regional settings on your device dictate whether Celsius or Fahrenheit is displayed. |
-
+| name| string | Maximum Length 64 | Current name of the accessory and must not be a null value |
+| StatusActive | bool | true/false | Accessoryʼs current working status<br>active: `{"StatusActive":true}` / inactive: `{"StatusActive":false}` |
+| StatusFault | uint8 | 1/0 | Accessory's current fault status<br>faulty: `{"StatusFault ":1}` / good: `{"StatusFault ":0}` |
+| StatusLowBattery | uint8 | 1/0 | Accessoryʼs current battery status<br>low battery: `{"StatusLowBattery ":1}` / good: `{"StatusLowBattery ":0}` |
+| StatusTampered| uint8 | 1/0 | Accessoryʼs current tampered status<br>tampered: `{"StatusTampered":1}` / non-tampered: `{"StatusTampered":0}` |
 
 ## Example
 
