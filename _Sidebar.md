@@ -15,6 +15,7 @@
    * [Garage door](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Garage-Door)
    * [HeaterCooler Service](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/HeaterCooler-Service)
    * [Humidity Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/HumiditySensor)
+   * [HumidifierDehumidifier Service](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/HumidifierDehumidifier-Service)
    * [Leak Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/LeakSensor)
    * [Light Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/LightSensor)
    * [Light Bulb / Dimmer](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Bulb-Dimmer)
