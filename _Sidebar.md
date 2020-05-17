@@ -27,6 +27,7 @@
    * [Occupancy detector](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Occupancy-Sensor)
    * [Outlet](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Outlet)
    * Relay
+   * [PlaybackDeviceService](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/PlaybackDeviceService)
    * [Security System](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Security-System)
    * [Speaker](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Speaker)
    * [Stateless Programmable Switch](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Stateless-Programmable-Switch)
