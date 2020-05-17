@@ -27,6 +27,7 @@ For new users, please start with the [official Node-RED docs](https://nodered.or
    * [HeaterCooler Service](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/HeaterCooler-Service)
    * [HumidifierDehumidifier Service](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/HumidifierDehumidifier-Service)
    * [Humidity Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/HumiditySensor)
+   * [IrrigationSystem Service](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/IrrigationSystem-Service)
    * [Leak Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/LeakSensor)
    * [Light Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/LightSensor)
    * [Light Bulb / Dimmer](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Bulb-Dimmer)
