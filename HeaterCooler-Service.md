@@ -1,3 +1,5 @@
+Used as an Air Conditioner accessory with 3 modes: Auto, Heat, Cool. Optionally able to control fan speed and enable fan swing mode.
+
 ## Characteristics
 
 | Characteristic | Optional/<br>Required | Accepted<br>Values | Description |
