@@ -29,6 +29,7 @@
    * Relay
    * [PlaybackDeviceService](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/PlaybackDeviceService)
    * [Security System](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Security-System)
+   * [Slat Service](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Slat-Service)
    * [Speaker](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Speaker)
    * [Stateless Programmable Switch](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Stateless-Programmable-Switch)
    * Stateful Programmable Switch
