@@ -8,7 +8,7 @@ To have a carbon monoxide sensor appear in the Home app, the CarbonMonoxide serv
 | --- | --- | --- |
 | CarbonMonoxideDetected | Required | |
 | CarbonMonoxideLevel | Optional | `{"CarbonMonoxideLevel":true}` |
-| CarbonMonoxidePeakLevel | Optional | `{"CarbonMonoxideLevel":true}` |
+| CarbonMonoxidePeakLevel | Optional | `{"CarbonMonoxidePeakLevel":true}` |
 | CarbonDioxideLevel | Optional | `{"CarbonDioxideLevel":true}` |
 | CarbonDioxidePeakLevel | Optional | `{"CarbonDioxidePeakLevel":true}` |
 
