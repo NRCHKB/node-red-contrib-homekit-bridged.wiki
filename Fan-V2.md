@@ -32,10 +32,12 @@ If you would like to limit the rotation speed to 4 speeds, use the following in 
 ```json
 {
     "SwingMode":true,
-    "RotationDirection":{
-        "validValues":[0,25,50,75,100]
+    "RotationSpeed":{
+        "minValue": 0,
+        "maxValue": 100,
+        "minStep":25
     },
-    "RotationSpeed":true
+    "RotationDirection":true
 }
 ```
 
