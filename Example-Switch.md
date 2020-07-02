@@ -26,53 +26,9 @@ Home.app            |  node-red | YouTube
 ```javascript
 [
     {
-        "id": "b5ddb14d.9b1b7",
-        "type": "homekit-service",
-        "z": "6b32db20.0e96ec",
-        "isParent": true,
-        "bridge": "8beb463a.38b428",
-        "parentService": "",
-        "name": "Example Switch",
-        "serviceName": "Switch",
-        "topic": "",
-        "filter": false,
-        "manufacturer": "Default Manufacturer",
-        "model": "Default Model",
-        "serialNo": "Default Serial Number",
-        "cameraConfigVideoProcessor": "",
-        "cameraConfigSource": "",
-        "cameraConfigStillImageSource": "",
-        "cameraConfigMaxStreams": "",
-        "cameraConfigMaxWidth": "",
-        "cameraConfigMaxHeight": "",
-        "cameraConfigMaxFPS": "",
-        "cameraConfigMaxBitrate": "",
-        "cameraConfigVideoCodec": "",
-        "cameraConfigAudioCodec": "",
-        "cameraConfigAudio": false,
-        "cameraConfigPacketSize": "",
-        "cameraConfigVerticalFlip": false,
-        "cameraConfigHorizontalFlip": false,
-        "cameraConfigMapVideo": "",
-        "cameraConfigMapAudio": "",
-        "cameraConfigVideoFilter": "",
-        "cameraConfigAdditionalCommandLine": "",
-        "cameraConfigDebug": false,
-        "cameraConfigInterfaceName": "",
-        "characteristicProperties": "{}",
-        "x": 500,
-        "y": 260,
-        "wires": [
-            [
-                "e7ac2cf8.b0bea"
-            ],
-            []
-        ]
-    },
-    {
-        "id": "f4fcc0e4.99cf2",
+        "id": "7509f965.646da8",
         "type": "inject",
-        "z": "6b32db20.0e96ec",
+        "z": "53127d0.a094d84",
         "name": "On",
         "topic": "",
         "payload": "{\"On\":true}",
@@ -81,32 +37,33 @@ Home.app            |  node-red | YouTube
         "crontab": "",
         "once": false,
         "onceDelay": 0.1,
-        "x": 270,
-        "y": 240,
+        "x": 230,
+        "y": 320,
         "wires": [
             [
-                "b5ddb14d.9b1b7"
+                "84c5345e.cea678"
             ]
         ]
     },
     {
-        "id": "e7ac2cf8.b0bea",
+        "id": "83aa9e6a.6ac9e",
         "type": "debug",
-        "z": "6b32db20.0e96ec",
+        "z": "53127d0.a094d84",
         "name": "HomeKit Out",
         "active": true,
         "tosidebar": true,
         "console": false,
         "tostatus": false,
         "complete": "payload",
-        "x": 690,
-        "y": 260,
+        "targetType": "msg",
+        "x": 650,
+        "y": 340,
         "wires": []
     },
     {
-        "id": "ff217df3.ebaed8",
+        "id": "6f909132.f78a",
         "type": "inject",
-        "z": "6b32db20.0e96ec",
+        "z": "53127d0.a094d84",
         "name": "Off",
         "topic": "",
         "payload": "{\"On\":false}",
@@ -115,16 +72,66 @@ Home.app            |  node-red | YouTube
         "crontab": "",
         "once": false,
         "onceDelay": 0.1,
-        "x": 270,
-        "y": 280,
+        "x": 230,
+        "y": 360,
         "wires": [
             [
-                "b5ddb14d.9b1b7"
+                "84c5345e.cea678"
             ]
         ]
     },
     {
-        "id": "8beb463a.38b428",
+        "id": "84c5345e.cea678",
+        "type": "homekit-service",
+        "z": "53127d0.a094d84",
+        "isParent": true,
+        "bridge": "51de116c.bb01",
+        "parentService": "",
+        "name": "Example Switch",
+        "serviceName": "Switch",
+        "topic": "",
+        "filter": false,
+        "manufacturer": "NRCHKB",
+        "model": "Default Model",
+        "serialNo": "1.1.1",
+        "firmwareRev": "1.1.1",
+        "hardwareRev": "1.1.1",
+        "softwareRev": "1.0.0",
+        "cameraConfigVideoProcessor": "ffmpeg",
+        "cameraConfigSource": "",
+        "cameraConfigStillImageSource": "",
+        "cameraConfigMaxStreams": 2,
+        "cameraConfigMaxWidth": 1280,
+        "cameraConfigMaxHeight": 720,
+        "cameraConfigMaxFPS": 10,
+        "cameraConfigMaxBitrate": 300,
+        "cameraConfigVideoCodec": "libx264",
+        "cameraConfigAudioCodec": "libfdk_aac",
+        "cameraConfigAudio": false,
+        "cameraConfigPacketSize": 1316,
+        "cameraConfigVerticalFlip": false,
+        "cameraConfigHorizontalFlip": false,
+        "cameraConfigMapVideo": "0:0",
+        "cameraConfigMapAudio": "0:1",
+        "cameraConfigVideoFilter": "scale=1280:720",
+        "cameraConfigAdditionalCommandLine": "-tune zerolatency",
+        "cameraConfigDebug": false,
+        "cameraConfigSnapshotOutput": "disabled",
+        "cameraConfigInterfaceName": "",
+        "characteristicProperties": "{}",
+        "x": 440,
+        "y": 340,
+        "wires": [
+            [
+                "83aa9e6a.6ac9e"
+            ],
+            [
+                "83aa9e6a.6ac9e"
+            ]
+        ]
+    },
+    {
+        "id": "51de116c.bb01",
         "type": "homekit-bridge",
         "z": "",
         "bridgeName": "Example Bridge",
@@ -133,7 +140,16 @@ Home.app            |  node-red | YouTube
         "allowInsecureRequest": false,
         "manufacturer": "Default Manufacturer",
         "model": "Default Model",
-        "serialNo": "Default Serial Number"
+        "serialNo": "Default Serial Number",
+        "customMdnsConfig": false,
+        "mdnsMulticast": true,
+        "mdnsInterface": "",
+        "mdnsPort": "",
+        "mdnsIp": "",
+        "mdnsTtl": "",
+        "mdnsLoopback": true,
+        "mdnsReuseAddr": true,
+        "allowMessagePassthrough": true
     }
 ]
 ```
