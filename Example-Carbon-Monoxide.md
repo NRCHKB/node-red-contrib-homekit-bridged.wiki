@@ -16,7 +16,7 @@ To have a carbon monoxide sensor appear in the Home app, the CarbonMonoxide serv
 
 | Characteristic | Format | Accepted Values | Notes |
 | --- | :---: | :---: | --- |
-| CarbonMonoxideDetected | uint8 | 0, 1 | Value of 0 indicates carbon monoxide levels are normal, 1 indicates alarm. |
+| CarbonMonoxideDetected | uint8 | 0, 1 | `0`: levels normal, `1`: levels abnormal |
 | CarbonMonoxideLevel | float | 0 - 100 | Sets current carbon monoxide level in PPM |
 | CarbonMonoxidePeakLevel | float | 0 - 100 | This is the peak level detected. It could be used as a 24-hour maximum or an all time maximum depending on the Node-RED programming. |
 | StatusActive | bool | true/false | `{"StatusActive":true}` / `{"StatusActive":false}` |
