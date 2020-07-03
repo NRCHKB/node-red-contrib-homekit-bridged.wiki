@@ -8,11 +8,11 @@ The Television Service is a complicated one. At its most basic it will be an on/
 
 Currently the example below has:
 * Television Service
-* Television Speaker
-* Input 0
-* Input 1
-* Input 2
-* Input 3
+* Television Speaker as child service of _Television Service_
+* Input 0 as child service of _Television Service_
+* Input 1 as child service of _Television Service_
+* Input 2 as child service of _Television Service_
+* Input 3 as child service of _Television Service_
 
 ## Example With Speaker and 4 inputs
 
@@ -52,19 +52,19 @@ The Input Source services will output payloads like `{"ConfiguredName":"Name"}` 
 
 **PLEASE NOTE** The linked services will need to re-select the parent service if the node red code below is copied to your system. This example should work with plugin version 1.0.4 or newer. 
 
-**View from Node Red**
+### View from Node Red
 
 ![Screen Shot 2020-04-08 at 1 26 09 PM](https://user-images.githubusercontent.com/38265886/78819862-83201b80-799c-11ea-88d0-82d67249dcf3.png)
 
-**View from HomeKit**
+### Television Service within iOS Home.app
 
 ![Screen Shot 2020-04-08 at 1 26 53 PM](https://user-images.githubusercontent.com/38265886/78819919-9d59f980-799c-11ea-804f-5642fbb81f4e.png)
 
-**Control Center Remote View**
+### Television Service child service inputs within iOS Control Center draw
 
 ![Screen Shot 2020-04-08 at 1 31 39 PM](https://user-images.githubusercontent.com/38265886/78820371-486ab300-799d-11ea-88a7-dbc746c780ad.png)
 
-**Node Red Code**
+### Node Red Code
 
 Triple-click to copy. Remember to set the linked services to the correct parent service.
 ```json
