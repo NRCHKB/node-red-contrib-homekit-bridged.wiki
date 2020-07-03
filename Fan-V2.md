@@ -16,8 +16,8 @@ Fan V2 is an adjustable-speed fan with the option to add oscillate and direction
 | --- | :---: | :---: | --- |
 | Active | bool | true/false | `{"Active":true}` / `{"Active":false}` |
 | RotationSpeed | int | 0 - 100 | Percentage, default step value = 1 |
-| RotationDirection | int | 0, 1 | Rotation direction, clockwise=0, counterclockwise=1 |
-| SwingMode | int | 0, 1 | Oscillate, on=1, off=0 |
+| RotationDirection | int | 0, 1 | `0`: clockwise, `1`: counter clockwise |
+| SwingMode | int | 0, 1 | Oscillate, `0`: disabled, `1`: enabled. Default: `0` |
 
 If you would like to have all features, use this in Characteristic Properties:
 ```json
