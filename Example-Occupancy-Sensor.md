@@ -17,9 +17,9 @@ To have a Occupancy Sensor Sensor appear in the Home.app showing the presence of
 | --- | :---: | :---: | --- |
 | OccupancyDetected | uint8 | 0, 1 | Value is set to 0 when occupancy is not detected |
 | StatusActive | bool | true/false | `{"StatusActive":true}` / `{"StatusActive":false}` |
-| StatusFault | uint8 | 0, 1 | Value of 0 indicates that there is no fault / `{"StatusFault" : 0}` |
-| StatusTampered | uint8 | 0, 1 | Value should set to 0 when the accessory has been reset to a non-tampered state / `{"StatusTampered" : 0}` |
-| StatusLowBattery | uint8 | 0, 1 | Value should set to 0 when the battery charges to a level thats above the low threshold /`{"StatusLowBattery": 0}` |
+| StatusFault | uint8 | 0, 1 | `0`: no fault, `1`: fault. Default: `0` |
+| StatusTampered | uint8 | 0, 1 | `0`: not tampered, `1`: tampered. Default: `0` |
+| StatusLowBattery | uint8 | 0, 1 | `0` normal, `1`: low. Default: `0` |
 
 ## Example
 
