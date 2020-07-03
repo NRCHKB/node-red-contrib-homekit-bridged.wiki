@@ -7,12 +7,12 @@ It is recommended that beginners get comfortable with Node Red and more simple H
 The Television Service is a complicated one. At its most basic it will be an on/off device that can send and receive the message `{"Active":0}` and `{"Active":1}`. In order to use additional features there needs to be linked services including (but not limited to) Input Source and Television Speaker.
 
 Currently the example below has:
-* Television Service
-* Television Speaker as child service of _Television Service_
-* Input 0 as child service of _Television Service_
-* Input 1 as child service of _Television Service_
-* Input 2 as child service of _Television Service_
-* Input 3 as child service of _Television Service_
+* **Television Service**
+* **Television Speaker** as child service of _Television Service_
+* **Input 0** as child service of _Television Service_
+* **Input 1** as child service of _Television Service_
+* **Input 2** as child service of _Television Service_
+* **Input 3** as child service of _Television Service_
 
 ## Example With Speaker and 4 inputs
 
