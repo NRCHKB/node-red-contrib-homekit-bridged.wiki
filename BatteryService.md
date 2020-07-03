@@ -1,5 +1,7 @@
 ## Characteristics
 
+**Note:** This service is to be used as a linked/child accessory as status of the parent's battery level.
+
 | Characteristic | Optional/<br>Required | Accepted<br>Values | Description |
 | --- | --- | --- | --- |
 |BatteryLevel|Required|0 - 100|Charged percentage. Default: `0`|
