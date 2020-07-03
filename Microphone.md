@@ -1,6 +1,6 @@
 ## Characteristics
 
-Note: This service is to be used as a linked/child accessory.
+**Note:** This service is to be used as a linked/child accessory.
 
 | Characteristic | Optional/<br>Required | Accepted<br>Values | Description |
 | --- | --- | --- | --- |
