@@ -96,17 +96,17 @@ Here is a list of Characteristics. Use this table to help determine which values
 |---|:---:|:---:|---|
 |AccessControlLevel|int|`0`-`2`||
 |AccessoryFlags|int|||
-|Active|int||`0`: inactive, `1`: active. Default: `0`|
+|Active|int|0,1|`0`: inactive, `1`: active. Default: `0`|
 |ActivityInterval|int|>=`0`||
 |AdministratorOnlyAccess|bool|`true`,`false`||
-|AirParticulateDensity|int|float|`0`-`1000`||
-|AirParticulateSize|int||`0`: 2.5M, `1`: 10M. Default: `0`|
-|AirQuality|read|int||
-|AudioFeedback|bool||0,1,2,3,4,5|`0`: unknown,`1`: excellent,`2`: good,`3`: fair,`4`: inferior,`5`: poor
+|AirParticulateDensity|float|`0`-`1000`||
+|AirParticulateSize|int|0,1|`0`: 2.5M, `1`: 10M. Default: `0`|
+|AirQuality|int|||
+|AudioFeedback|bool|0,1,2,3,4,5|`0`: unknown,`1`: excellent,`2`: good,`3`: fair,`4`: inferior,`5`: poor|
 |BatteryLevel|int|`0`-`100`||
 |Brightness|int|`0`-`100`||
 |CameraOperatingModeIndicator|int|0,1|`0`: disable, `1`: enable. Default: `0`|
-|CarbonDioxideDetected|int||`0`: normal, `1`: abnormal. Default: `0`|
+|CarbonDioxideDetected|int|0,1|`0`: normal, `1`: abnormal. Default: `0`|
 |CarbonDioxideLevel|float|`0`-`100000`|||
 |CarbonDioxidePeakLevel|float|`0`-`100000`|||
 |CarbonMonoxideDetected|int|0,1|`0`: normal, `1`: abnormal. Default: `0`|
@@ -119,7 +119,7 @@ Here is a list of Characteristics. Use this table to help determine which values
 |ColorTemperature|int|`140`-`500`||
 |ContactSensorState|int||`0`: detected, `1`: not detected. Default: `0`|
 |CoolingThresholdTemperature|float10-35|||
-|CurrentAirPurifierState|int||`0`: inactive, `1`: idle, `2`: active. Default: `0`|
+|CurrentAirPurifierState|int|0,1,2|`0`: inactive, `1`: idle, `2`: active. Default: `0`|
 |CurrentAmbientLightLevel|float|`0.0001`-`100000`|||
 |CurrentDoorState|int|0,1,2,3,4|`0`: open, `1`: closed, `2`: opening, `3`: closing, `4`: stopped. Default: `0`|
 |CurrentFanState|int|0,1,2|`0`: inactive, `1`: idle, `2`: active. Default: `0`|
@@ -132,7 +132,7 @@ Here is a list of Characteristics. Use this table to help determine which values
 |CurrentSlatState|int|0,1,2|`0`: fixed, `1`: jammed, `2`: swinging. Default: `0`|
 |CurrentTemperature|float|`0`-`100`|||
 |CurrentTiltAngle|int|`-90`-`90`||
-|CurrentTransport|bool|||
+|CurrentTransport|bool|`true`,`false`||
 |CurrentVerticalTiltAngle|int|`-90`-`90`||
 |DataStreamHAPTransport|TLV8|||
 |DataStreamHAPTransportInterrupt|TLV8|||
@@ -140,21 +140,21 @@ Here is a list of Characteristics. Use this table to help determine which values
 |EventRetransmissionMaximum|int|||
 |EventSnapshotsActive|int|0,1|`0`: disable, `1`: enable. Default: `0`|
 |EventTransmissionCounters|int|||
-|FilterChangeIndication|int||`0`: filter ok, `1`: change filter. Default: `0`|
+|FilterChangeIndication|int|0,1|`0`: filter ok, `1`: change filter. Default: `0`|
 |FilterLifeLevel|float|`0`-`100`|||
 |FirmwareRevision|string|||
 |HardwareRevision|string|||
-|HeatingThresholdTemperature|float|0-25|step: 0.1||
-|HoldPosition|write|bool||
+|HeatingThresholdTemperature|float|`0`-`25`|step: `0.1`|
+|HoldPosition|bool|`true`,`false`||
 |HomeKitCameraActive|int|0,1|`0`: off, `1`: on. Default: 0|
-|Hue|float|0-360|step: 1||
-|Identify|write|bool||
-|ImageMirroring|bool|||
-|ImageRotation|float|`0`-`270`|step: `90`||
+|Hue|float|`0`-`360`|step: `1`|
+|Identify|bool|`true`,`false`||
+|ImageMirroring|bool|`true`,`false`||
+|ImageRotation|float|`0`-`270`|step: `90`|
 |InUse|int||`0`: not in use, `1`: in use. Default: `0`|
 |IsConfigured|int|0,1|`0`: not configured, `1`: configured|
 |LeakDetected|int|0,1|`0`: not detected, `1`: detected. Default: `0`|
-|LockControlPoint|write|TLV8||
+|LockControlPoint|TLV8|||
 |LockCurrentState|int|0,1,2,3|`0`: unsecured, `1`: secured, `2`: jammed, `3`: unknown. Default: `0`|
 |LockLastKnownAction|int|0,1,2,3,4,5,6,7,8|`0`: secured physically interior, `1`: unsecured physically interior, `2`: secured physically exterior, `3`: unsecured physically exterior, `4`: secured by keypad, `5`: unsecured by keypad, `6`: secured remotely, `7`: unsecured remotely, `8`: secured by timeout. Default: `0`|
 |LockManagementAutoSecurityTimeout|int||Seconds|
@@ -176,7 +176,7 @@ Here is a list of Characteristics. Use this table to help determine which values
 |NightVision|bool|`true`,`false`||
 |NitrogenDioxideDensity|float|`0`-`1000`|step: `1`|
 |ObstructionDetected|bool|`true`,`false`||
-|OccupancyDetected|int||`0`: not detected, `1`: detected|
+|OccupancyDetected|int|0,1|`0`: not detected, `1`: detected|
 |On|bool|`true`,`false`||
 |OperatingStateResponse|TLV8|||
 |OpticalZoom|float|||
@@ -191,9 +191,9 @@ Here is a list of Characteristics. Use this table to help determine which values
 |Ping|binary data|||
 |PM10Density|float|`0`-`1000`|step: `1`|
 |PM2_5Density|float|`0`-`1000`|step: `1`|
-|PositionState|int|0,1,2|`0`: decreading, `1`: increasing, `2`: stopped. Default: `0`|
+|PositionState|int|0,1,2|`0`: deing, `1`: increasing, `2`: stopped. Default: `0`|
 |ProductData||||
-|ProgrammableSwitchEvent|int||`0`: single press, `1`: double press, `3`: long press|
+|ProgrammableSwitchEvent|int|0,1,2|`0`: single press, `1`: double press, `2`: long press|
 |ProgramMode|int|0,1,2|`0`: no program scheduled, `1`: program scheduled, `2`: manual mode. Default: `0`|
 |ReceivedSignalStrengthIndication|int|||
 |ReceiverSensitivity|int|||
@@ -204,7 +204,7 @@ Here is a list of Characteristics. Use this table to help determine which values
 |ResetFilterIndication|int|0,1|`0`: not indicated, `1`: indicated. Default: `0`|
 |RotationDirection|int|0,1|`0`: clockwise, `1`: anticlockwise. Default: `0`|
 |RotationSpeed|float|`0`-`100`|step: `1`|
-|RouterStatus|int|0,1|`0`: ready. `1`: not ready. Default: `0`|
+|RouterStatus|int|0,1|`0`:y. `1`: noty. Default: `0`|
 |Saturation|float|`0`-`100`|step: `1`|
 |SecuritySystemAlarmType|int|0,1|`0`: no alarm, `1`: alarm. Default: `0`|
 |SecuritySystemCurrentState|int|0,1,2,3,4|`0`: stay armed, `1`: away armed, `2`: night armed, `3`: disarmed, `4`: alarm triggered. Default: `0`|
