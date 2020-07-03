@@ -19,7 +19,7 @@ To have a Occupancy Sensor Sensor appear in the Home.app showing the presence of
 | StatusActive | bool | true/false | `true`: active, `false`: not active. Default: `true` |
 | StatusFault | uint8 | 0, 1 | `0`: no fault, `1`: fault. Default: `0` |
 | StatusTampered | uint8 | 0, 1 | `0`: not tampered, `1`: tampered. Default: `0` |
-| StatusLowBattery | uint8 | 0, 1 | `0` normal, `1`: low. Default: `0` |
+| StatusLowBattery | uint8 | 0, 1 | `0`: normal, `1`: low. Default: `0` |
 
 ## Example
 
