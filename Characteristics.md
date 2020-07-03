@@ -10,17 +10,17 @@ The characteristic properties do not set any value in the item, instead they tel
 
 Here are some examples of how Characteristic Properties work. These will be moved to their respective example pages as more documentation is written ([help wanted](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/issues/50)).
 
-### On/off bulb
+### On/off bulb (No optional characteristics: empty JSON object)
 ```json
 {}
 ```
-### Dimmable bulb
+### Dimmable bulb (Enable optional characteristic _Brightness_)
 ```json
 {
     "Brightness":true
 }
 ```
-### Color changing bulb
+### Color changing bulb (Enable optional characteristics _Brightness, Hue, Saturation_)
 ```json
 {
     "Brightness":true,
