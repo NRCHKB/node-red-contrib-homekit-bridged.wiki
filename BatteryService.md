@@ -1,6 +1,6 @@
-## Characteristics
-
 **Note:** This service is to be used as a linked/child accessory as status of the parent's battery level.
+
+## Characteristics
 
 | Characteristic | Optional/<br>Required | Accepted<br>Values | Description |
 | --- | --- | --- | --- |
