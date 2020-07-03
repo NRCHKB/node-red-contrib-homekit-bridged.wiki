@@ -15,8 +15,8 @@ To have a Occupancy Sensor Sensor appear in the Home.app showing the presence of
 
 | Characteristic | Format | Accepted Values | Notes |
 | --- | :---: | :---: | --- |
-| OccupancyDetected | uint8 | 0, 1 | Value is set to 0 when occupancy is not detected |
-| StatusActive | bool | true/false | `{"StatusActive":true}` / `{"StatusActive":false}` |
+| OccupancyDetected | uint8 | 0, 1 | `0`: not detected, `1`: detected. Default: `0`  |
+| StatusActive | bool | true/false | `true`: active, `false`: not active. Default: `true` |
 | StatusFault | uint8 | 0, 1 | `0`: no fault, `1`: fault. Default: `0` |
 | StatusTampered | uint8 | 0, 1 | `0`: not tampered, `1`: tampered. Default: `0` |
 | StatusLowBattery | uint8 | 0, 1 | `0` normal, `1`: low. Default: `0` |
