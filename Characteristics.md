@@ -101,8 +101,8 @@ Here is a list of Characteristics. Use this table to help determine which values
 |AdministratorOnlyAccess|bool|`true`,`false`||
 |AirParticulateDensity|float|`0`-`1000`||
 |AirParticulateSize|int|0,1|`0`: 2.5M, `1`: 10M. Default: `0`|
-|AirQuality|int|||
-|AudioFeedback|bool|0,1,2,3,4,5|`0`: unknown,`1`: excellent,`2`: good,`3`: fair,`4`: inferior,`5`: poor|
+|AirQuality|int|0,1,2,3,4,5|`0`: unknown,`1`: excellent,`2`: good,`3`: fair,`4`: inferior,`5`: poor|
+|AudioFeedback|bool|||
 |BatteryLevel|int|`0`-`100`||
 |Brightness|int|`0`-`100`||
 |CameraOperatingModeIndicator|int|0,1|`0`: disable, `1`: enable. Default: `0`|
