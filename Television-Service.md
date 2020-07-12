@@ -75,17 +75,24 @@ Triple-click to copy. Remember to set the linked services to the correct parent 
 
 Known remote codes include:
 ```
-REWIND = 0
-FAST_FORWARD = 1
-NEXT_TRACK = 2
-PREVIOUS_TRACK = 3
-ARROW_UP = 4
-ARROW_DOWN = 5
-ARROW_LEFT = 6
-ARROW_RIGHT = 7
-SELECT = 8
-BACK = 9
-EXIT = 10
-PLAY_PAUSE = 11
-INFORMATION = 15
+RemoteKey:0 REWIND
+RemoteKey:1 FAST_FORWARD
+RemoteKey:2 NEXT_TRACK
+RemoteKey:3 PREVIOUS_TRACK
+RemoteKey:4 ARROW_UP
+RemoteKey:5 ARROW_DOWN
+RemoteKey:6 ARROW_LEFT
+RemoteKey:7 ARROW_RIGHT
+RemoteKey:8 SELECT
+RemoteKey:9 BACK
+RemoteKey:10 EXIT
+RemoteKey:11 PLAY_PAUSE
+RemoteKey:15 INFORMATION
+
+VolumeSelector:0 VOLUME_UP
+VolumeSelector:1 VOLUME_DOWN
+
+Active:0 POWER_OFF
+Active:1 POWER_ON
+
 ```
