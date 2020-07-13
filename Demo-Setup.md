@@ -55,6 +55,7 @@ The next screen will ask for an 8-digit code. This can be found below many of th
 <img width="262" alt="Screen Shot 2020-07-12 at 9 52 15 PM" src="https://user-images.githubusercontent.com/38265886/87266082-fa78b600-c489-11ea-8c5f-26456975d5f2.png">
 
 **5. Experiment!**
+
 Congratulations! If you have made it this far, you should have some demo services added to the Home app! 
 
 From here you can start playing. There are 2 nodes to interact with, they are blue "Inject" nodes with buttons on the left side and green "Debug" nodes with buttons on the left. The Inject nodes trigger an action which will update one or more values in the Home app. Debug nodes will provide output from the Home app in the debug screen in Node-RED (top right of the window, click the button that looks like a bug).
