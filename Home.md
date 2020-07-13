@@ -5,7 +5,9 @@ This wiki will be used to share examples so that users may see how this plugin f
 
 For new users, please start with the [official Node-RED docs](https://nodered.org/docs/) before continuing.
 
-### [Quick Start Guide](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Quick-Start)
+### [Demo Setup](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Demo-Setup)
+
+Once you have Node-RED running, head over to the Demo Setup page for the easiest demo setup we can provide. This is the setup we use for testing new releases - the demos can be copied directly into Node-RED and added to HomeKit.
 
 ***
 
