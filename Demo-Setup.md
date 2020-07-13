@@ -46,9 +46,9 @@ Once you have linked all services to a Parent Service, you are ready to hit the 
 
 Once deployed, you can add the bridge(s) to HomeKit using an iOS or iPad OS device. 
 
-First open your Home app and click "Add Device"
+First open your Home app and click "Add Accessory"
 
-Next you will have to click "Don't have a code or can't scan?" to get to the next screen. There you will find devices labeled "Demo..." - click one and continue.
+Next you will have to click "Don't have a code or can't scan?" to get to the next screen. There you will find your bridge labeled "Demo..." - click one and continue.
 
 The next screen will ask for an 8-digit code. This can be found below many of the HomeKit nodes (the number 153-10-538 in the screenshot below) on your Node-RED screen or in the "Configuration Nodes" area. Type in this code then click next and follow the prompts on screen.
 
