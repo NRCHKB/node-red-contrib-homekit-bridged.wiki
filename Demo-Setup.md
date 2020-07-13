@@ -16,10 +16,7 @@ Once you have things installed, you are ready to get started. Simply find a sect
 
 ### Connecting Linked to Parent Services
 
-This plugin has 3 types of node: 
-1. Bridge
-2. Parent
-3. Linked
+This plugin has 3 types of node; Bridge, Parent, and Linked.
 
 The Bridge is a configuration node and will not be visible at first when using the demo setup.
 
