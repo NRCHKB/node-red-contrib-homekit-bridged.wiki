@@ -1,4 +1,6 @@
 [Home](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki)
+
+* [Demo Setup](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Demo-Setup)
 * [Roadmap](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Roadmap)
 * Examples
    * [Air Purifier](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-AirPurifier)
