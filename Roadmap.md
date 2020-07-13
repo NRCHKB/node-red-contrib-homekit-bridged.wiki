@@ -1,6 +1,9 @@
 Here is a list of some things that have been accomplished over the last year or so. Also a few ideas that have been discussed. Please see the issues area to discuss and make new requests.
 
-(updated April 15, 2020)
+(updated July 12, 2020)
+
+## Current efforts:
+* @crxporter is beginning a new effort for a full [Demo Setup](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Demo-Setup) please check it out and see [#301](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/issues/301) to discuss
 
 ## Potential next developments:
 * Characteristics properties as GUI option in node configuration
