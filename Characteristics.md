@@ -78,11 +78,11 @@ Some characteristics are available to almost all services but do not do much to 
 
 This list is not meant to be a comprehensive or exhaustive list of general characteristics.
 
-| Characteristic | Format | Accepted Values | Notes |
-| --- | :---: | :---: | --- |
-| StatusActive | bool | true/false | True indicates the accessory is active and has no errors |
-| StatusTampered | uint8 | 0, 1 | Normal=0, tampered=1 |
-| StatusFault | uint8 | 0, 1 | Normal=0, fault=1 |
+|Characteristic|Format|Accepted Values|Notes|
+|---|:---:|:---:|---|
+|StatusActive|bool|`true`,`false`|`true` indicates the accessory is active and has no errors|
+|StatusTampered|int|0, 1| `0`: Normal, `1`: Tampered|
+|StatusFault|int|0, 1|`0`: Normal, `1`: Fault|
 
 When these values are used, the detail screen of your accessory will show new fields under "status" to display these values. Example:
 
