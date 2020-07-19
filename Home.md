@@ -38,7 +38,6 @@ Once you have Node-RED running, head over to the Demo Setup page for the easiest
    * [Microphone](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Microphone)
    * [Motion Sensor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/MotionSensor)
    * [Occupancy detector](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Occupancy-Sensor)
-   * [PlaybackDeviceService](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/PlaybackDeviceService)
    * [Outlet](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Outlet)
    * Relay
    * [Security System](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Security-System)
