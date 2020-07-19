@@ -118,7 +118,7 @@ Here is a list of Characteristics. Use this table to help determine which values
 |ChargingState|int||`0`: not charging, `1`: charging, `2`: not chargeable. Default: `0`|
 |ColorTemperature|int|`140`-`500`||
 |ContactSensorState|int|0,1|`0`: detected, `1`: not detected. Default: `0`|
-|CoolingThresholdTemperature|float10-35|||
+|CoolingThresholdTemperature|float|`10`-`35`||
 |CurrentAirPurifierState|int|0,1,2|`0`: inactive, `1`: idle, `2`: active. Default: `0`|
 |CurrentAmbientLightLevel|float|`0.0001`-`100000`|||
 |CurrentDoorState|int|0,1,2,3,4|`0`: open, `1`: closed, `2`: opening, `3`: closing, `4`: stopped. Default: `0`|
