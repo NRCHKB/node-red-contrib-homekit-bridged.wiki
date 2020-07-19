@@ -151,7 +151,7 @@ Here is a list of Characteristics. Use this table to help determine which values
 |Identify|bool|`true`,`false`||
 |ImageMirroring|bool|`true`,`false`||
 |ImageRotation|float|`0`-`270`|step: `90`|
-|InUse|int||`0`: not in use, `1`: in use. Default: `0`|
+|InUse|int|0,1|`0`: not in use, `1`: in use. Default: `0`|
 |IsConfigured|int|0,1|`0`: not configured, `1`: configured|
 |LeakDetected|int|0,1|`0`: not detected, `1`: detected. Default: `0`|
 |LockControlPoint|TLV8|||
