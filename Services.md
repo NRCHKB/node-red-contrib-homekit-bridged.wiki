@@ -24,7 +24,7 @@ This is a (possibly incomplete) list of currently functional services (version 0
 |Faucet|Active||
 |FilterMaintenance|FilterChangeIndication||
 |Garage door opener|Current state, target state, obstruction detected||
-|Heater Cooler|Active, current heater cooler state, target heater cooler state, current temperature|Fan with heater|
+|Heater Cooler|Active, current heater cooler state, target heater cooler state, current temperature|Air conditioner system|
 |Humidifier / dehumidifier|Current relative humidity, current humidifier dehumidifier state, target humidifier dehumidifier state, active||
 |Humidity sensor|Current relative humidity||
 |IrrigationSystem|Active, ProgramMode, InUse||
