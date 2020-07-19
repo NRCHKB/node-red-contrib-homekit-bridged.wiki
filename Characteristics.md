@@ -259,7 +259,6 @@ Here is a list of Characteristics. Use this table to help determine which values
 |ValveType|int|0,1,2,3|`0`: generic valve, `1`: irrigation, `2`: shower head, `3`: water faucet. Default: `0`|
 |Version|string|||
 |VideoAnalysisActive|int|||
-|VideoAnalysisActive||||
 |VOCDensity|float|`0`-`1000`|step: `1`|
 |Volume|int|`0`-`100`||
 |WakeConfiguration|TLV8|||
