@@ -117,7 +117,7 @@ Here is a list of Characteristics. Use this table to help determine which values
 |CharacteristicValueTransitionControl|TLV8|||
 |ChargingState|int||`0`: not charging, `1`: charging, `2`: not chargeable. Default: `0`|
 |ColorTemperature|int|`140`-`500`||
-|ContactSensorState|int||`0`: detected, `1`: not detected. Default: `0`|
+|ContactSensorState|int|0,1|`0`: detected, `1`: not detected. Default: `0`|
 |CoolingThresholdTemperature|float10-35|||
 |CurrentAirPurifierState|int|0,1,2|`0`: inactive, `1`: idle, `2`: active. Default: `0`|
 |CurrentAmbientLightLevel|float|`0.0001`-`100000`|||
@@ -126,7 +126,7 @@ Here is a list of Characteristics. Use this table to help determine which values
 |CurrentHeaterCoolerState|int|0,1,2,3|`0`: inactive, `1`: idle, `2`: heating, `3`: cooling. Default: `0`|
 |CurrentHeatingCoolingState|int|0,1,2|`0`: off, `1`: heat, `2`: cool. Default: `0`|
 |CurrentHorizontalTiltAngle|int|`-90`-`90`||
-|CurrentHumidifierDehumidifierState|int||`0`: inactive, `1`: idle, `2`: humidifying, `3`: dehumidifying. Default: `0`|
+|CurrentHumidifierDehumidifierState|int|0,1,2,3|`0`: inactive, `1`: idle, `2`: humidifying, `3`: dehumidifying. Default: `0`|
 |CurrentPosition|int|`0`-`100`||
 |CurrentRelativeHumidity|float|`0`-`100`|||
 |CurrentSlatState|int|0,1,2|`0`: fixed, `1`: jammed, `2`: swinging. Default: `0`|
