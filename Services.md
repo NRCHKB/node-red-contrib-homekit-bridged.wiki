@@ -1,8 +1,6 @@
-The Service node represents the single device you want to control or query. As of version 0.5.1, every service node creates its own HAP accessory.
+The Service node represents the accessory you want to control or query within the Home app. Some service nodes can only be set/used as a child-service, such as the BatteryService, to any other Service node (accessory).
 
-This is a (possibly incomplete) list of currently functional services (version 0.5.1)
-
-|Service Name|Required Characteristics|Example Items|
+|Service Name|Required Characteristics|Example use|
 |---|---|---|
 |AccessControl|AccessControlLevel||
 |AccessoryInformation|Identify, Manufacturer, Model,
