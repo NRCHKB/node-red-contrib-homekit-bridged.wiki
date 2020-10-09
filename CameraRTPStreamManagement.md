@@ -9,3 +9,95 @@
 |SupportedVideoStreamConfiguration|Required|||
 |SupportedRTPConfiguration|Required|||
 |Name|Optional|`String`||
+
+## Notes on Cameras
+
+Cameras are a complicated situation. If you are running the [Docker way](https://github.com/NRCHKB/node-red-contrib-homekit-docker) then FFMPEG will be preinstalled for you with several of the options preset (may not have all hardware accelerations built). Alternately you can download and compile your own version of FFMPEG with the build flags you need for your cameras.
+
+For those writing examples, please include how you have installed FFMPEG!
+
+It is recommended to add only one camera per bridge. The camera should be the "parent" service with "motion" and "doorbell" (if used) as linked services.
+
+## Examples
+
+### Unifi Protect
+
+Example written by CRXPorter.\
+Cameras tested:
+- Unifi G3 Flex
+- Unifi G3 Bullet
+- Unifi G4 Doorbell
+
+Motion detection and doorbell presses are available for advanced users, ask @crxporter on discord. A new Unifi node is pending from CRXPorter - hopefully coming late 2020.
+
+FFMPEG was installed on a pi 4. Nodered was installed with the official nodered on pi install script.
+
+**FFMPEG Install**
+
+Install build tools
+```
+sudo apt install git pkg-config autoconf automake libtool libx264-dev
+```
+
+ALSA runtime library
+```
+sudo apt install libasound2-dev
+```
+
+Download and build fdk-aac
+```
+cd ~
+git clone https://github.com/mstorsjo/fdk-aac.git
+cd fdk-aac
+sudo ./autogen.sh
+sudo ./configure --prefix=/usr/local --enable-shared --enable-static
+sudo make -j4
+sudo make install
+sudo ldconfig
+```
+
+Download and build ffmpeg
+```
+cd ~
+git clone https://github.com/FFmpeg/FFmpeg.git
+cd FFmpeg
+sudo ./configure --prefix=/usr/local --arch=armel --target-os=linux --enable-omx-rpi --enable-nonfree --enable-gpl --enable-libfdk-aac --enable-mmal --enable-libx264 --enable-decoder=h264 --enable-network --enable-protocol=tcp --enable-demuxer=rtsp
+sudo make -j4
+sudo make install
+```
+
+Clean up
+```
+cd ~
+rm -rf FFmpeg
+rm -rf fdk-aac
+```
+
+**Cameras Setup**
+
+The camera node setup is quite simple for Unifi. Be sure to enable unauthenticated still images on your cameras. My fields are filled out as shown:
+```
+Video Processor: ffmpeg
+Source: -re -rtsp_transport tcp -i rtsp://10.0.0.1:7447/randomstring
+Still image source: -i http://10.0.1.4/snap.jpeg
+Max Streams: 3
+Max Width: 960
+Max Height: 720
+Max FPS: 10
+Max Bitrate: 3072
+Video Codec: h264_omx
+Audio Codec: libfdk_aac
+Audio: yes
+Packet Sixe: 564
+Map Video: 0:1
+Map Audio: 0:0
+Video Filter: scale=960:720
+Additional Command Line: -preset slow -profile:v high -level 4.2 -x264-params intra-refresh=1:bframes=0
+```
+
+This is a work in progress. Written October 9, 2020. Please find me (crxporter) on [our discord server](https://discord.gg/uvYac5u) if you're having problems or would like more information.
+
+### Reolink
+
+(reolink here by @itsj4y)
+
