@@ -101,3 +101,23 @@ This is a work in progress. Written October 9, 2020. Please find me (crxporter) 
 
 (reolink here by @itsj4y)
 
+Replace XXX with your camera's password.
+Do not use Video Filter with copy codec.
+There may be more ideal settings but these should get you up and running.
+
+Video Processor: ffmpeg
+Source: -re -rtsp_transport tcp -i rtsp://admin:XXX@10.0.1.125:544//h264Preview_01_sub
+Still image source: -i http://10.0.1.125/cgi-bin/api.cgi?cmd=Snap&amp;channel=0&amp;rs=wuuPhkmUCeI9WG7C&amp;user=admin&amp;password=XXX
+Max Streams: 2
+Max Width: 1280
+Max Height: 720
+Max FPS: 10
+Max Bitrate: 3000
+Video Codec: copy
+Audio Codec: libfdk_aac
+Audio: no
+Packet Size: 1316
+Map Video: 0:0
+Map Audio: 0:1
+Additional Command Line: -tune zerolatency
+
