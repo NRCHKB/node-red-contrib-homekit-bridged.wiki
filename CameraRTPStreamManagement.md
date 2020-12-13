@@ -24,9 +24,9 @@ It is recommended to add only one camera per bridge. The camera should be the "p
 
 Example written by CRXPorter. Date 21 November, 2020. Plugin version 1.2.0, Node-RED version 1.2.5.
 
-Hardware:
--Raspberry Pi Zero W
--Raspberry Pi Camera Module V2
+Hardware:\
+-Raspberry Pi Zero W\
+-Raspberry Pi Camera Module V2\
 
 **Software setup:**
 
