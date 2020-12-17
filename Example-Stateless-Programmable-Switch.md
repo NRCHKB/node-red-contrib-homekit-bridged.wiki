@@ -32,9 +32,9 @@ These examples are meant to be copied into your Node-RED system and adapted to y
 
 ### Single Button
 
-This example is a single button with 3 press options: "Single Press", "Double Press", or "Long Press". Each of these can be set in the Home app to set a scene. Note the scene settings for these buttons is done from within the button settings in the Home app rather than the automation screen.
+This example is a single button with 3 press options: "Single Press", "Double Press", or "Long Press". Each of these can be set in the Home.app to set a scene. Note the scene settings for these buttons is done from within the button settings in the Home app rather than the automation screen.
 
-In the Home app, this example appears as a single button with 3 press actions:
+In the Home.app, this example appears as a single button with 3 press actions:
 
 <img width="442" alt="Screen Shot 2019-06-29 at 10 41 45 AM" src="https://user-images.githubusercontent.com/38265886/60386452-7f00be00-9a5a-11e9-9a88-6493163822c9.png">
 
@@ -49,14 +49,14 @@ Copyable Node-RED Flow:
 
 ### Single Button Example applied for dimming a light bulb
 
-The following example is using a Stateless Programme Switch to control a light bulb. Even it is connected to a [Philips Hue node](https://flows.nodered.org/node/node-red-contrib-huemagic) to control the particular light bulb, it can be used also for sending payload for brightness also to a [NRCHKB Light Bulb](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Bulb-Dimmer) generated accessory.
+The following example is using a `Stateless Programme Switch` to control a light bulb. Even it is connected to a [Philips Hue node](https://flows.nodered.org/node/node-red-contrib-huemagic) to control the particular light bulb, it can be used also for sending payload for brightness also to a [NRCHKB Light Bulb](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Bulb-Dimmer) generated accessory.
 
-The following flow was design to having the following features available by pressing the a button
+The following flow was designed to have the following features available by pressing the a button:
 * Single press - Toggle light switching _on_ with recent brightness and _off_
 * Double press - Switch Light _on with full brightness_, but with _different color temperature_ depending on evening time
 * Long press - dim light bulb _stepwise up to 100% brightness_ and _down to 0%_ as long as the button remains pressed
 
-The example relies on a hardware setup using an [Aqara button](https://www.aqara.com/us/wireless_mini_switch.html) connected via a [Zigbee gateway to Node-red](https://flows.nodered.org/node/node-red-contrib-deconz). The `Stateless Programmeable Switch` accessory is bridged with NRCHKB to have it available in the Home.App e. g. for further processing using actions, but the logic for the features above is applied within node-red. This has the advantage the capabilities are still available even the HomeKit Hub is offline/out of order which happens some time if it gets disconnected from the WIFI at night...
+The example relies on a hardware setup using an [Aqara button](https://www.aqara.com/us/wireless_mini_switch.html) connected via a [Zigbee gateway to Node-red](https://flows.nodered.org/node/node-red-contrib-deconz). The `Stateless Programmeable Switch` accessory is bridged with NRCHKB to have it available in the Home.App (e. g. for further processing using actions, but the logic for the features above is applied within node-red). This has the advantage the capabilities are still available, even the HomeKit Hub (e. g. aTV is offline/out of order which happens some time if it gets disconnected from the WIFI at night).
 
 Node-RED flow looks like:
 
@@ -77,8 +77,8 @@ wicht persists the following values:
    "updated":"2020-11-04T14:08:59+01:00"
 }
 ```
-The Author of this example leave it to your own choice whether to persist this value globally or locally within the flow. 
-For the dimming feature there is also the need persist a factor whether the bulb shall dimming brighter or darker, which is represented by a `stepValue`. The function node for A `btnLongPress` event controls the brightness. Here is an excerpt of the code to figure out the concept for dimming:
+The Author of this example leave it to your own choice, whether to persist this value in Node-red globally or locally within the flow. 
+For the dimming feature there is also a need persist a factor whether the bulb shall dimming brighter or darker, which is represented by a `stepValue`. The function node for A `btnLongPress` event controls the brightness. Here is an excerpt of the code to illustrate the coding concept for dimming:
 
 ```
 var stepValue  = flow.get('BedroomLightBulbLeftsideBedStepValue') || 10;
@@ -106,7 +106,7 @@ if (stepValue > 0) {
 }
 ...
 ```
-Some more tricky is the required generation of messages needed for increment/decrement the brightness based on the state of a long pressed button. The following diagram gives an overview what's happend in the rellated part of the flow:
+Some more tricky is the required generation of messages needed for increment/decrement the brightness based on the state of a long pressed button. In this application it is required because the deCONZ connected AQARA button  doesn't provide a "pulsed" `BTN_LONG_PRESS`event. The following diagram gives an overview what's happens in the related part of the flow:
 
 <img width="2087" alt="image" src="https://user-images.githubusercontent.com/37173958/98128082-be91b280-1eb7-11eb-8528-79995e7d5107.png">
 
@@ -150,7 +150,7 @@ The buttons are configured the same as the previous example with some added info
 
 The `ServiceLabelIndex` is required so all buttons don't appear as "Button 1".
 
-In the Home app, my example looks like this:
+In the Home.app, my example looks like this:
 
 <img width="428" alt="Screen Shot 2019-06-29 at 11 21 23 AM" src="https://user-images.githubusercontent.com/38265886/60386830-0866bf00-9a60-11e9-9f82-576a2e56e640.png">
 
