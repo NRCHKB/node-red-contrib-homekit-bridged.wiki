@@ -62,7 +62,7 @@ Node-RED flow looks like:
 
 <img width="1697" alt="image" src="https://user-images.githubusercontent.com/37173958/98122564-0eb94680-1eb1-11eb-9590-d775e2830b62.png">
 
-There are some specials in this flow. First prerequisite is to persist the recent state if the light bulb
+There are some specials in this flow. First prerequisite is to persist the recent state of the light bulb:
 `
 flow.set('BedroomLightBulbLeftsideBed', msg.payload)
 `
@@ -106,7 +106,7 @@ if (stepValue > 0) {
 }
 ...
 ```
-Some more tricky is the required generation of messages needed for increment/decrement the brightness based on the state of a long pressed button. In this application it is required because the deCONZ connected AQARA button  doesn't provide a "pulsed" `BTN_LONG_PRESS`event. The following diagram gives an overview what's happens in the related part of the flow:
+Some more tricky is the required generation of messages needed for increment/decrement the brightness based on the state of a long pressed button. In this application it is required because the deCONZ connected AQARA button doesn't provide a "pulsed" `BTN_LONG_PRESS`-event. The following diagram gives an overview what's happens in the related part of the flow:
 
 <img width="2087" alt="image" src="https://user-images.githubusercontent.com/37173958/98128082-be91b280-1eb7-11eb-8528-79995e7d5107.png">
 
