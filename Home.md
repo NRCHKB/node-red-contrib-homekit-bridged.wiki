@@ -56,4 +56,5 @@ Once you have Node-RED running, head over to the Demo Setup page for the easiest
    * [Window Covering](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Window-Covering)
 * [Services](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Services)
 * [Characteristics](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Characteristics)
+* [Output Messages](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Output-Messages)
 * [Credits](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Credits)
