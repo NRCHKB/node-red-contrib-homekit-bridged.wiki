@@ -7,10 +7,10 @@ From version `1.3.0` on, the parts of the message will _always_ include `msg.hap
 Note, `msg.hap.context` is left for compatibility with previous versions of the plugin but is considered depreciated and will be removed in version `2.0.0`. Please transfer your flows to use `msg.hap.session` instead.
 
 The new message part `msg.hap.session` will exist only if the message is initiated from Home app. This object will include the following:
--`msg.hap.session.sessionID` : UUID unique to each HAP connection
--`msg.hap.session.username` : A unique identifier for each user, essentially a random string which will be different for each Apple ID your home is shared with
--`msg.hap.session.remoteAddress` : the IP address where the message came from (iPhone, iPad, computer, Apple TV, HomePod, etc)
--'msg.hap.session.localAddress` : the IP where your HomeKit bridge lives, will match wherever you host NodeRED
+* `msg.hap.session.sessionID` : UUID unique to each HAP connection
+* `msg.hap.session.username` : A unique identifier for each user, essentially a random string which will be different for each Apple ID your home is shared with
+* `msg.hap.session.remoteAddress` : the IP address where the message came from (iPhone, iPad, computer, Apple TV, HomePod, etc)
+* 'msg.hap.session.localAddress` : the IP where your HomeKit bridge lives, will match wherever you host NodeRED
 
 The `msg.hap.session` object can therefore be used to determine who or which device is initiating changes to your setup.
 
