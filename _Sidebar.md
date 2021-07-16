@@ -47,4 +47,5 @@
 * [Services](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Services)
 * [Characteristics](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Characteristics)
 * [Output Messages](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Output-Messages)
+* [Move to New System](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Migrating-to-New-Setup)
 * [Credits](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Credits)
