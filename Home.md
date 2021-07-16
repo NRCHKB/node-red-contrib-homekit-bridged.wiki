@@ -12,6 +12,7 @@ Once you have Node-RED running, head over to the Demo Setup page for the easiest
 ***
 
 ## Wiki Contents
+* [Demo Setup](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Demo-Setup)
 * [Roadmap](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Roadmap)
 * Examples
    * [Air Purifier](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-AirPurifier)
@@ -52,9 +53,11 @@ Once you have Node-RED running, head over to the Demo Setup page for the easiest
    * [Thermostat](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Thermostat)
    * Time Information
    * [Valve](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Valve)
+   * [Washing Machine Monitor](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Washing-Machine-Monitor)
    * [Window](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Window)
    * [Window Covering](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Example-Window-Covering)
 * [Services](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Services)
 * [Characteristics](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Characteristics)
 * [Output Messages](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Output-Messages)
+* [Move to New System](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Migrating-to-New-Setup)
 * [Credits](https://github.com/NRCHKB/node-red-contrib-homekit-bridged/wiki/Credits)
