@@ -1,1 +1,1 @@
-Our wiki has been moved to [https://nrchkb.github.io/](https://nrchkb.github.io/)
+# Our wiki has been moved to [https://nrchkb.github.io/](https://nrchkb.github.io/)
